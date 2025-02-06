@@ -1,4 +1,4 @@
-1-6-9-74-
+1-6-9-74-70-
 Materias:
  -1-6-2-none
  -2-4-1-none
@@ -9,69 +9,157 @@ Materias:
  -7-3-2-none
  -8-1-1-none
  -9-10-2-none
-ALGO-1-7-2
-PI1-1-1-2
-GA-1-4-2
-EE-1-3-2
-CAL1-1-5-2
-IE-1-2-2
-ILM-1-2-2
-CAL2-2-4-1
-ALGE-2-4-1
-ED-2-5-1
-FIS1-2-4-1
-PROBA-2-4-1
-CIR1-2-2-1
-PI2-2-1-1
-QT-2-2-1
-PO-3-5-2
-PI3-3-1-2
-AOC-3-4-2
-MATER-3-2-2
-CCA-3-4-2
-FIS2-3-4-2
-CAL3-3-4-2
-DES-3-3-2
-BD-4-7-1
-ELETRO1-4-4-1
-POOV-4-6-1
-ELETROMAG-4-2-1
-FIS3-4-4-1
-CAL4-4-4-1
-PI4-4-1-1
-ELETRO2-5-4-2
-CE-5-4-2
-SO-5-4-2
-WEB1-5-3-2
-SS-5-5-2
-DIGT-5-4-2
-CALNUM-5-3-2
-PI5-5-1-2
-ESOF-6-4-1
-PC-6-4-1
-CONTROL-6-4-1
-WEB2-6-5-1
-MICRO-6-6-1
-PI6-6-1-1
-MEC-6-2-1
-ELETROPOT-7-4-2
-PDM-7-6-2
-INSTA-7-3-2
-INSTRU-7-4-2
-PI7-7-1-2
-FT-7-2-2
-REDES-7-4-2
-MTC-7-3-2
-PDI-8-3-1
-SD-8-4-1
-CG-8-5-1
-LFA-8-8-1
-RI-8-2-1
-PI8-8-1-1
-CLP-8-3-1
-ETICA-8-3-1
-PSC-9-6-2
-IA-9-5-2
-CA-9-3-2
-GEST-9-2-2
-COMP-9-4-2
+ALGO-1-7-2-Ernani Cláudio Borges
+PI1-1-1-2-Bruno Rodrigues de Oliveira
+GA-1-4-2-Jorge Alencar
+EE-1-3-2-SE
+CAL1-1-5-2-Leandro Martins da Silva
+IE-1-2-2-Luiz Pessoa Vicente Neto
+ILM-1-2-2-Rogério Melo Nepomuceno
+CAL2-2-4-1-Leandro Martins da Silva
+ALGE-2-4-1-Jorge Alencar
+ED-2-5-1-Daniela Resende Silva Orbolato
+FIS1-2-4-1-Anderson Osvaldo Ribeiro
+PROBA-2-4-1-Muriel
+CIR1-2-2-1-Andréia Crico dos Santos
+PI2-2-1-1-Gustavo Finholt
+QT-2-2-1-Márcia do Nascimento Portes
+PO-3-5-2-Daniela Resende Silva Orbolato
+PI3-3-1-2-Marcelo da Silva Barreiro
+AOC-3-4-2-Frederico Renato Gomes
+MATER-3-2-2-Andréia Crico dos Santos
+CCA-3-4-2-Daniel Caixeta
+FIS2-3-4-2-Luiz Pessoa Vicente Neto
+CAL3-3-4-2-Leandro Martins da Silva
+DES-3-3-2-Marcelo da Silva Barreiro
+BD-4-7-1-Camilo de Lelis Tosta Paula
+ELETRO1-4-4-1-Kety Rosa Barros
+POOV-4-6-1-Rafael Godoi Orbolato
+ELETROMAG-4-2-1-Andréia Crico dos Santos
+FIS3-4-4-1-Anderson Osvaldo Ribeiro
+CAL4-4-4-1-Leandro Martins da Silva
+PI4-4-1-1-Gustavo Finholt
+ELETRO2-5-4-2-Kety Rosa Barros
+CE-5-4-2-Daniel Caixeta
+SO-5-4-2-Marco Antônio Maciel Pereira
+WEB1-5-3-2-Gustavo Marino Botta
+SS-5-5-2-Clidenor Ferreira de Araújo Filho
+DIGT-5-4-2-Luiz Pessoa Vicente Neto
+CALNUM-5-3-2-José Ricardo Gonçalves Manzan
+PI5-5-1-2-Gustavo Finholt
+ESOF-6-4-1-Mauro Borges França
+PC-6-4-1-SE
+CONTROL-6-4-1-Bruno Rodrigues de Oliveira
+WEB2-6-5-1-Rafael Godoi Orbolato
+MICRO-6-6-1-Robson Borges Rodrigues
+PI6-6-1-1-Gustavo Finholt
+MEC-6-2-1-Anderson Osvaldo Ribeiro
+ELETROPOT-7-4-2-Daniel Caixeta
+PDM-7-6-2-Jefferson Beethoven Martins
+INSTA-7-3-2-Andréia Crico dos Santos
+INSTRU-7-4-2-Robson Borges Rodrigues
+PI7-7-1-2-SE
+FT-7-2-2-Luiz Pessoa Vicente Neto
+REDES-7-4-2-Frederico Renato Gomes
+MTC-7-3-2-None
+PDI-8-3-1-Marcelo da Silva Barreiro
+SD-8-4-1-Rogério Melo Nepomuceno
+CG-8-5-1-None
+LFA-8-8-1-Daniela Resende Silva Orbolato
+RI-8-2-1-SE
+PI8-8-1-1-SE
+CLP-8-3-1-Robson Borges Rodrigues
+ETICA-8-3-1-Ana Lúcia Araújo Borges
+PSC-9-6-2-Robson Borges Rodrigues
+IA-9-5-2-Jefferson Beethoven Martins
+CA-9-3-2-Denise Custódio
+GEST-9-2-2-Ana Lúcia Araújo Borges
+COMP-9-4-2-Rafael Godoi Orbolato
+Professores:
+Ademir da Guia Oliveira
+Adriano Eurípedes Medeiros Martins
+Ana Cristina Borges Fiuza
+Ana Lúcia Araújo Borges
+Anderson Osvaldo Ribeiro
+Andréia Crico dos Santos
+Anelise dos Santos Mendonça
+Bruno Rodrigues de Oliveira
+Camilo de Lelis Tosta Paula
+Clidenor Ferreira de Araújo Filho
+Cristiane Corrêa Resende
+Cristiane Guimarães Morais
+Daniel Caixeta
+Daniela Resende Silva Orbolato
+Danilo Bizinotto Borges
+Denise Custódio
+Diego Silva Batista de Sousa
+Dirceu Fernando Ferreira
+Walter Andrade de Freitas
+Eduardo Augusto Silvestre
+Elisa Norberto
+Elson de Paula
+Ernani Cláudio Borges
+Ernani Viriato de Melo
+Frederico Miranda
+Frederico Renato Gomes
+Gustavo Finholt
+Gustavo Marino Botta
+Hélio Lima
+Henrique de Oliveira Moreira
+Hugo Leonardo Pereira Rufino
+Jefferson Beethoven Martins
+Johann Max Hofmann Magalhães
+Jorge Alencar
+José Ricardo Gonçalves Manzan
+Júlio César Ferreira
+Kety Rosa Barros
+Leandro Martins da Silva
+Lidia Bononi
+Livia Letícia Zanier Gomes
+Luiz Pessoa Vicente Neto
+Marcelo da Silva Barreiro
+Marcelo Pansani Freitas
+Marcelo Ponciano da Silva
+Márcia do Nascimento Portes
+Marco Antônio Maciel Pereira
+Marília Dias Ferreira
+Mauro Borges França
+Muriel
+Paula Nakamoto
+Rafael Godoi Orbolato
+Raquel Bodart
+Rayanne Marcia Finholdt Prado
+Renato de Oliveira
+Roberto Gil Rodrigues Almeida
+Robson Borges Rodrigues
+Rogélio dos Reis Dias
+Rogério Melo Nepomuceno
+Rogério Rodrigues Lacerda Costa
+Sandro
+Substituto computação
+Silas
+Substituto eletrônica
+Substituto Matemática
+Thalita Mendes Resende
+Vinícius Fonseca Maciel
+Viviane Moretto da Silva Fuly
+Walter
+Wilma Maria Pereira
+Aline Alves Ribeiro
+
+07h10:08h00
+08h00:08h50
+08h50:09h40
+09h50:10h40
+10h40:11h30
+11h30:12h20
+13h00:13h50
+13h50:14h40
+14h40:15h30
+15h40:16h30
+16h30:17h20
+17h20:18h10
+19h00:19h50
+19h50:20h40
+20h50:21h40
+21h40:22h30

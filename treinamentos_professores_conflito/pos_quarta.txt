@@ -35,21 +35,21 @@ ETICA-8-3-1
 PSC-9-6-2
 CA-9-3-2
 CAL1-1-3-2
-CAL2-2-2-1
+CAL2-2-4-1
 ALGE-2-2-1
-ED-2-3-1
+ED-2-5-1
 FIS1-2-4-1
-PROBA-2-4-1
-CIR1-2-2-1
+PROBA-2-2-1
 QT-2-2-1
 PO-3-3-2
 AOC-3-2-2
 MATER-3-2-2
-CCA-3-4-2
-FIS2-3-2-2
+CCA-3-2-2
+FIS2-3-4-2
 CAL3-3-4-2
 ELETRO1-4-2-1
-FIS3-4-4-1
+ELETROMAG-4-2-1
+FIS3-4-2-1
 CAL4-4-2-1
 ELETRO2-5-2-2
 CE-5-4-2
@@ -58,8 +58,8 @@ SS-5-3-2
 DIGT-5-2-2
 ESOF-6-2-1
 PC-6-2-1
-CONTROL-6-4-1
-WEB2-6-3-1
+CONTROL-6-2-1
+WEB2-6-5-1
 MEC-6-2-1
 ELETROPOT-7-2-2
 INSTRU-7-2-2
@@ -68,4 +68,143 @@ REDES-7-2-2
 SD-8-2-1
 CG-8-3-1
 IA-9-3-2
-COMP-9-2-2
+COMP-9-2-2Professores:
+Ademir da Guia Oliveira
+
+Adriano Eurípedes Medeiros Martins
+
+Ana Cristina Borges Fiuza
+
+Ana Lúcia Araújo Borges
+
+Anderson Osvaldo Ribeiro
+
+Andréia Crico dos Santos
+
+Anelise dos Santos Mendonça
+
+Bruno Rodrigues de Oliveira
+
+Camilo de Lelis Tosta Paula
+
+Clidenor Ferreira de Araújo Filho
+
+Cristiane Corrêa Resende
+
+Cristiane Guimarães Morais
+
+Daniel Caixeta
+
+Daniela Resende Silva Orbolato
+
+Danilo Bizinotto Borges
+
+Denise Custódio
+
+Diego Silva Batista de Sousa
+
+Dirceu Fernando Ferreira
+
+Walter Andrade de Freitas
+
+Eduardo Augusto Silvestre
+
+Elisa Norberto
+
+Elson de Paula
+
+Ernani Cláudio Borges
+
+Ernani Viriato de Melo
+
+Frederico Miranda
+
+Frederico Renato Gomes
+
+Gustavo Finholt
+
+Gustavo Marino Botta
+
+Hélio Lima
+
+Henrique de Oliveira Moreira
+
+Hugo Leonardo Pereira Rufino
+
+Jefferson Beethoven Martins
+
+Johann Max Hofmann Magalhães
+
+Jorge Alencar
+
+José Ricardo Gonçalves Manzan
+
+Júlio César Ferreira
+
+Kety Rosa Barros
+
+Leandro Martins da Silva
+
+Lidia Bononi
+
+Livia Letícia Zanier Gomes
+
+Luiz Pessoa Vicente Neto
+
+Marcelo da Silva Barreiro
+
+Marcelo Pansani Freitas
+
+Marcelo Ponciano da Silva
+
+Márcia do Nascimento Portes
+
+Marco Antônio Maciel Pereira
+
+Marília Dias Ferreira
+
+Mauro Borges França
+
+Muriel
+
+Paula Nakamoto
+
+Rafael Godoi Orbolato
+
+Raquel Bodart
+
+Rayanne Marcia Finholdt Prado
+
+Renato de Oliveira
+
+Roberto Gil Rodrigues Almeida
+
+Robson Borges Rodrigues
+
+Rogélio dos Reis Dias
+
+Rogério Melo Nepomuceno
+
+Rogério Rodrigues Lacerda Costa
+
+Sandro
+
+Substituto computação
+
+Silas
+
+Substituto eletrônica
+
+Substituto Matemática
+
+Thalita Mendes Resende
+
+Vinícius Fonseca Maciel
+
+Viviane Moretto da Silva Fuly
+
+Walter
+
+Wilma Maria Pereira
+
+Aline Alves Ribeiro

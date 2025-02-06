@@ -664,33 +664,34 @@ def ag():
         fathers = selectFather(geracao)
         geracao = breed(fathers)
         geracao = mutate(geracao)
-        os.system('cls')
-        print('█'*(int ((i*43)/gens)) ,end='')
-        print(' '*(int (((gens-i)*43)/gens)) ,end='')
-        seg = diferenca.total_seconds()
-        m = int (seg/60)
-        seg -= m*60
-        h = int (m/60)
-        m -= h*60
-        if i != 0:
-            segT = diferenca.total_seconds()*gens/i
-        else:
-            segT = 0
-        mT = int (segT/60)
-        segT -= mT*60
-        hT = int (mT/60)
-        mT -= hT*60
-        if i == 0:
-            print(' %d/%d %2.3f/%2.3fs' % (i,gens,diferenca.total_seconds(),float('inf')))
-        else:
-            print(' %d/%d %dh-%dm-%2.3fs/%dh-%dm-%2.3fs' % (i,gens,h,m,seg,hT,mT,segT))
-        accumulate+=1
-        if accumulate >= pause:
-            print('Stop: ',end='')
-            meta = input()
-            accumulate = 0
-        if meta == 'S':
-            break
+        if(i%1000 == 0 or i == 1):
+            os.system('cls')
+            print('█'*(int ((i*43)/gens)) ,end='')
+            print(' '*(int (((gens-i)*43)/gens)) ,end='')
+            seg = diferenca.total_seconds()
+            m = int (seg/60)
+            seg -= m*60
+            h = int (m/60)
+            m -= h*60
+            if i != 0:
+                segT = diferenca.total_seconds()*gens/i
+            else:
+                segT = 0
+            mT = int (segT/60)
+            segT -= mT*60
+            hT = int (mT/60)
+            mT -= hT*60
+            if i == 0:
+                print(' %d/%d %2.3f/%2.3fs' % (i,gens,diferenca.total_seconds(),float('inf')))
+            else:
+                print(' %d/%d %dh-%dm-%2.3fs/%dh-%dm-%2.3fs' % (i,gens,h,m,seg,hT,mT,segT))
+            accumulate+=1
+            if accumulate >= pause:
+                print('Stop: ',end='')
+                meta = input()
+                accumulate = 0
+            if meta == 'S':
+                break
     geracao = calcula_fit(geracao)
     geracao = order(geracao, 0, gen_size)
     show(geracao[0].fit[0],geracao[0].fit[1],geracao[0].fit[2],geracao[0].fit[3], geracao[0])

@@ -16,6 +16,7 @@ names = {}
 limitationTurma = {}
 limitationQuant = {}
 limitationMoment = {}
+profNames = {}
 indexLine = 0
 indexLine2 = 0
 step = 0
@@ -25,6 +26,9 @@ semana = 0
 horarios = 0
 turmas = 0
 materias = 0
+professores = 0
+profList = {}
+indexProf = 0
 for conteudo in arquivo:
     if step == 0:
         if conteudo == "Materias:\n":
@@ -35,10 +39,14 @@ for conteudo in arquivo:
             horarios = 3
             turmas = int (aux[2])
             materias = int (aux[3])
+            professores = int (aux[4])
     elif step == 1:
         aux = conteudo.split('-')
-        if (int(aux[2]) == 2 or int(aux[2]) == 4 or int(aux[2]) == 5) and aux[0] != ' ':
+        if conteudo == "Professores:\n":
+            step = 2
+        elif (int(aux[2]) == 2 or int(aux[2]) == 4 or int(aux[2]) == 5) and aux[0] != ' ':
             names[indexLine] = aux[0]
+            profNames[indexLine] = aux[4]
             limitationTurma[indexLine] = int (aux[1])
             limitationQuant[indexLine] = int (aux[2])
             limitationMoment[indexLine] = int (aux[3])
@@ -50,6 +58,9 @@ for conteudo in arquivo:
             newlimitationQuant[indexLine2] = int (aux[2])
             newlimitationMoment[indexLine2] = int (aux[3])
             indexLine2+=1
+    elif step == 2:
+        profList[indexProf] = conteudo
+        indexProf+=1
 materias = indexLine-1
 arquivo.close()
 
@@ -60,7 +71,7 @@ gen_size = 100
 class grade:
     fit = []
     grade = [[]]
-    def __init__(self, semana, horario, turmas, materias):
+    def __init__(self, semana, horario, turmas, materias, professores):
         self.grade = [[]]*(semana*horario)
         self.fit = [0]*6
         for i in range(semana*horario):
@@ -68,13 +79,13 @@ class grade:
             for j in range(turmas):
                 self.grade[i][j] = random.randint(1,materias)
 
-    def mostra(self, semana, horario, turmas):
+    def mostra(self, semana, horario, turmas, professores):
         for i in range(turmas):
             for j in range(semana*horario):
                 print('%7d' % self.grade[j][i], end=" ")
             print()
 
-    def calcula_fit(self, semana, horario, turmas):
+    def calcula_fit(self, semana, horario, turmas, professores):
         testeTurma = 0
         testeTurmaPos = 0
         for i in range(turmas):
@@ -94,27 +105,40 @@ class grade:
             if testa == 1:
                 testeQuant+=1
 
+        testeProf = 0
+        for k in range(professores):
+            for i in range(semana*horario):
+                testa = 0
+                for j in range(turmas):
+                    if(profList[k] == profNames[self.grade[i][j]]):
+                        testa+=1
+                if testa > 0:
+                    testa-=1
+                testeProf+=testa
+
         self.fit[0] = testeTurmaPos*0.7
         self.fit[0] -= testeTurma*0.5
         self.fit[0] += testeQuant*0.5
+        self.fit[0] -= testeProf*0.5
 
         self.fit[1] = testeTurmaPos*0.7
+        self.fit[1] -= testeTurma*0.5
 
-        self.fit[2] -= testeTurma*0.5
+        self.fit[2] = testeQuant*0.5
 
-        self.fit[3] = testeQuant*0.5
+        self.fit[3] -= testeProf*0.5
 
 
 def initialize_gen():
     gen = []
     for i in range(gen_size):
-        gradeaux = grade(semana, horarios, turmas, materias)
+        gradeaux = grade(semana, horarios, turmas, materias, professores)
         gen.append(gradeaux)
     return gen
 
 def calcula_fit(geracao):
     for i in range(gen_size):
-        geracao[i].calcula_fit(semana, horarios, turmas)
+        geracao[i].calcula_fit(semana, horarios, turmas, professores)
     return geracao
 
 def order(geracao, fitatual, size):
@@ -232,8 +256,8 @@ def gen_child(father1, father2):
     vh = random.randint(0,1)
     if vh == 0:
         cut = random.randint(1,semana*horarios-1)
-        child1 = grade(semana, horarios, turmas, materias)
-        child2 = grade(semana, horarios, turmas, materias)
+        child1 = grade(semana, horarios, turmas, materias, professores)
+        child2 = grade(semana, horarios, turmas, materias, professores)
         for i in range(cut):
             for j in range(turmas):
                 child1.grade[i][j] = father1.grade[i][j]
@@ -246,8 +270,8 @@ def gen_child(father1, father2):
         child.append(child2)
     else:
         cut = random.randint(1,turmas-1)
-        child1 = grade(semana, horarios, turmas, materias)
-        child2 = grade(semana, horarios, turmas, materias)
+        child1 = grade(semana, horarios, turmas, materias, professores)
+        child2 = grade(semana, horarios, turmas, materias, professores)
         for i in range(semana*horarios):
             for j in range(cut):
                 child1.grade[i][j] = father1.grade[i][j]
@@ -262,8 +286,8 @@ def gen_child(father1, father2):
     vh = random.randint(0,1)
     if vh == 0:
         cut = random.randint(1,semana*horarios-1)
-        child1 = grade(semana, horarios, turmas, materias)
-        child2 = grade(semana, horarios, turmas, materias)
+        child1 = grade(semana, horarios, turmas, materias, professores)
+        child2 = grade(semana, horarios, turmas, materias, professores)
         for i in range(cut):
             for j in range(turmas):
                 child1.grade[i][j] = father1.grade[i][j]
@@ -276,8 +300,8 @@ def gen_child(father1, father2):
         child.append(child2)
     else:
         cut = random.randint(1,turmas-1)
-        child1 = grade(semana, horarios, turmas, materias)
-        child2 = grade(semana, horarios, turmas, materias)
+        child1 = grade(semana, horarios, turmas, materias, professores)
+        child2 = grade(semana, horarios, turmas, materias, professores)
         for i in range(semana*horarios):
             for j in range(cut):
                 child1.grade[i][j] = father1.grade[i][j]
@@ -416,39 +440,65 @@ def show(fitS, fitA, fitB, fitC, melhor):
     
     wb = Workbook()
     wb.create_sheet()
+    wb.create_sheet()
     ws = wb.active
     ws.title = "Grade Horária"
+    wsP = wb.worksheets[1]
+    wsP.title = "Grade Professores"
 
     ws.row_dimensions[2].height = 35
+    wsP.row_dimensions[2].height = 35
+    wsP.column_dimensions['B'].width = 50
     
     ws['A1'].font = header_font
     ws['A1'].fill = header_fill
     ws['A1'].alignment = header_alignment
+    wsP['A1'].font = header_font
+    wsP['A1'].fill = header_fill
+    wsP['A1'].alignment = header_alignment
 
     for i in range(semana):
         ws[calldia[i]] = 'Quarta'
         ws[calldia[i]].font = header_font
         ws[calldia[i]].fill = header_fill
         ws[calldia[i]].alignment = header_alignment
+        wsP[calldia[i]] = 'Quarta'
+        wsP[calldia[i]].font = header_font
+        wsP[calldia[i]].fill = header_fill
+        wsP[calldia[i]].alignment = header_alignment
 
     hs = ['']
     for i in range(semana*horarios*2):
-        hs.append(horas[i%horarios])
+        hs.append(horas[i])
     ws.append(hs)
+    wsP.append(hs)
+    
     for i in ws[2]:
+        i.font = header_font
+        i.fill = header_fill
+        i.alignment = header_horario_alignment
+    for i in wsP[2]:
         i.font = header_font
         i.fill = header_fill
         i.alignment = header_horario_alignment
 
     for i in range(turmas):
         line = ['EC-%dº' % (i+1)]
+        line2 = ['EC-%dº' % (i+1)]
         for j in range(semana*horarios):
             line.append(names[melhor.grade[j][i]])
             line.append(names[melhor.grade[j][i]])
+            line2.append(profNames[melhor.grade[j][i]])
+            line2.append(profNames[melhor.grade[j][i]])
         ws.append(line)
+        wsP.append(line2)
     
     for j in range(turmas):
         for i in ws[j+3]:
+            i.font = body_font
+            i.fill = body_fill
+            i.alignment = body_alignment
+        for i in wsP[j+3]:
             i.font = body_font
             i.fill = body_fill
             i.alignment = body_alignment
@@ -457,16 +507,33 @@ def show(fitS, fitA, fitB, fitC, melhor):
         i.font = header_font
         i.fill = header_fill
         i.alignment = header_alignment
+    for i in wsP['A']:
+        i.font = header_font
+        i.fill = header_fill
+        i.alignment = header_alignment
 
     for row in ws.iter_rows(min_row=1, max_row=ws.max_row, min_col=1, max_col=ws.max_column):
+        for cell in row:
+            cell.border = thin_border
+    for row in wsP.iter_rows(min_row=1, max_row=wsP.max_row, min_col=1, max_col=wsP.max_column):
         for cell in row:
             cell.border = thin_border
 
     for i in range(semana):
         ws.merge_cells(margemdia[i])
+        wsP.merge_cells(margemdia[i])
     ws.merge_cells('A1:A2')
+    wsP.merge_cells('A1:A2')
 
-    wsR = wb.worksheets[1]
+    for i in range(3,12):
+        ws.merge_cells('B%d:C%d' % (i,i))
+        ws.merge_cells('D%d:E%d' % (i,i))
+        ws.merge_cells('F%d:G%d' % (i,i))
+        wsP.merge_cells('B%d:C%d' % (i,i))
+        wsP.merge_cells('D%d:E%d' % (i,i))
+        wsP.merge_cells('F%d:G%d' % (i,i))
+
+    wsR = wb.worksheets[2]
     wsR.title = "Resultados"
 
     wsR['A1'] = 'Fit S'
@@ -503,7 +570,7 @@ def show(fitS, fitA, fitB, fitC, melhor):
     wsR['A4'].border = thin_border
     wsR['B4'].border = thin_border
 
-    wb.save("resultados2/grade_quarta.xlsx")
+    wb.save("resultados/grade_quarta.xlsx")
 
 def ag():
     global indexLine2
@@ -520,33 +587,34 @@ def ag():
         fathers = selectFather(geracao)
         geracao = breed(fathers)
         geracao = mutate(geracao)
-        os.system('cls')
-        print('█'*(int ((i*43)/gens)) ,end='')
-        print(' '*(int (((gens-i)*43)/gens)) ,end='')
-        seg = diferenca.total_seconds()
-        m = int (seg/60)
-        seg -= m*60
-        h = int (m/60)
-        m -= h*60
-        if i != 0:
-            segT = diferenca.total_seconds()*gens/i
-        else:
-            segT = 0
-        mT = int (segT/60)
-        segT -= mT*60
-        hT = int (mT/60)
-        mT -= hT*60
-        if i == 0:
-            print(' %d/%d %2.3f/%2.3fs' % (i,gens,diferenca.total_seconds(),float('inf')))
-        else:
-            print(' %d/%d %dh-%dm-%2.3fs/%dh-%dm-%2.3fs' % (i,gens,h,m,seg,hT,mT,segT))
-        accumulate+=1
-        if accumulate >= pause:
-            print('Stop: ',end='')
-            meta = input()
-            accumulate = 0
-        if meta == 'S':
-            break
+        if(i%1000 == 0 or i == 1):
+            os.system('cls')
+            print('█'*(int ((i*43)/gens)) ,end='')
+            print(' '*(int (((gens-i)*43)/gens)) ,end='')
+            seg = diferenca.total_seconds()
+            m = int (seg/60)
+            seg -= m*60
+            h = int (m/60)
+            m -= h*60
+            if i != 0:
+                segT = diferenca.total_seconds()*gens/i
+            else:
+                segT = 0
+            mT = int (segT/60)
+            segT -= mT*60
+            hT = int (mT/60)
+            mT -= hT*60
+            if i == 0:
+                print(' %d/%d %2.3f/%2.3fs' % (i,gens,diferenca.total_seconds(),float('inf')))
+            else:
+                print(' %d/%d %dh-%dm-%2.3fs/%dh-%dm-%2.3fs' % (i,gens,h,m,seg,hT,mT,segT))
+            accumulate+=1
+            if accumulate >= pause:
+                print('Stop: ',end='')
+                meta = input()
+                accumulate = 0
+            if meta == 'S':
+                break
     geracao = calcula_fit(geracao)
     geracao = order(geracao, 0, gen_size)
     show(geracao[0].fit[0],geracao[0].fit[3],geracao[0].fit[2],geracao[0].fit[1], geracao[0])
@@ -579,6 +647,12 @@ def ag():
         else:
             arquivo.write('%s-%d-%d-%d' % (newnames[i], newlimitationTurma[i], newlimitationQuant[i], newlimitationMoment[i]))
 
+    arquivo.write('Professores:\n')
+    for i in range(professores):
+        if i != professores-1:
+            arquivo.write('%s\n' % (profList[i]))
+        else:
+            arquivo.write('%s' % (profList[i]))
     arquivo.close
 
     os.system('cls')

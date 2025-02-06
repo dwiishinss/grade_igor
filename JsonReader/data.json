@@ -1,0 +1,1138 @@
+{
+    "cursos": [
+        {
+            "name": "Engenharia de Computa\u00e7\u00e3o",
+            "turmas": [
+                {
+                    "turma": 0,
+                    "segunda": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6",
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "terca": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6",
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "quarta": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6",
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "quinta": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6",
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "sexta": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6",
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "sabado": [],
+                    "domingo": [],
+                    "materias": []
+                },
+                {
+                    "turma": 1,
+                    "segunda": [
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "terca": [
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "quarta": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "quinta": [
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "sexta": [
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "sabado": [],
+                    "domingo": [],
+                    "materias": [
+                        {
+                            "name": "ALGO",
+                            "teacher": "23",
+                            "aulas": 7
+                        },
+                        {
+                            "name": "PI1",
+                            "teacher": "8",
+                            "aulas": 1
+                        },
+                        {
+                            "name": "GA",
+                            "teacher": "34",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "EE",
+                            "teacher": "0",
+                            "aulas": 3
+                        },
+                        {
+                            "name": "CAL1",
+                            "teacher": "38",
+                            "aulas": 5
+                        },
+                        {
+                            "name": "IE",
+                            "teacher": "41",
+                            "aulas": 2
+                        },
+                        {
+                            "name": "ILM",
+                            "teacher": "58",
+                            "aulas": 2
+                        }
+                    ]
+                },
+                {
+                    "turma": 2,
+                    "segunda": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "terca": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "quarta": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "quinta": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "sexta": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "sabado": [],
+                    "domingo": [],
+                    "materias": [
+                        {
+                            "name": "CAL2",
+                            "teacher": "38",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "ALGE",
+                            "teacher": "34",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "ED",
+                            "teacher": "14",
+                            "aulas": 5
+                        },
+                        {
+                            "name": "FIS1",
+                            "teacher": "5",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "PROBA",
+                            "teacher": "49",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "CIR1",
+                            "teacher": "6",
+                            "aulas": 2
+                        },
+                        {
+                            "name": "PI2",
+                            "teacher": "27",
+                            "aulas": 1
+                        },
+                        {
+                            "name": "QT",
+                            "teacher": "45",
+                            "aulas": 2
+                        }
+                    ]
+                },
+                {
+                    "turma": 3,
+                    "segunda": [
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "terca": [
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "quarta": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "quinta": [
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "sexta": [
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "sabado": [],
+                    "domingo": [],
+                    "materias": [
+                        {
+                            "name": "PO",
+                            "teacher": "14",
+                            "aulas": 5
+                        },
+                        {
+                            "name": "PI3",
+                            "teacher": "42",
+                            "aulas": 1
+                        },
+                        {
+                            "name": "AOC",
+                            "teacher": "26",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "MATER",
+                            "teacher": "6",
+                            "aulas": 2
+                        },
+                        {
+                            "name": "CCA",
+                            "teacher": "13",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "FIS2",
+                            "teacher": "41",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "CAL3",
+                            "teacher": "38",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "DES",
+                            "teacher": "42",
+                            "aulas": 3
+                        }
+                    ]
+                },
+                {
+                    "turma": 4,
+                    "segunda": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "terca": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "quarta": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "quinta": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "sexta": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "sabado": [],
+                    "domingo": [],
+                    "materias": [
+                        {
+                            "name": "BD",
+                            "teacher": "9",
+                            "aulas": 7
+                        },
+                        {
+                            "name": "ELETRO1",
+                            "teacher": "37",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "POOV",
+                            "teacher": "51",
+                            "aulas": 6
+                        },
+                        {
+                            "name": "ELETROMAG",
+                            "teacher": "6",
+                            "aulas": 2
+                        },
+                        {
+                            "name": "FIS3",
+                            "teacher": "5",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "CAL4",
+                            "teacher": "38",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "PI4",
+                            "teacher": "27",
+                            "aulas": 1
+                        }
+                    ]
+                },
+                {
+                    "turma": 5,
+                    "segunda": [
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "terca": [
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "quarta": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "quinta": [
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "sexta": [
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "sabado": [],
+                    "domingo": [],
+                    "materias": [
+                        {
+                            "name": "ELETRO2",
+                            "teacher": "37",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "CE",
+                            "teacher": "13",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "SO",
+                            "teacher": "46",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "WEB1",
+                            "teacher": "28",
+                            "aulas": 3
+                        },
+                        {
+                            "name": "SS",
+                            "teacher": "10",
+                            "aulas": 5
+                        },
+                        {
+                            "name": "DIGT",
+                            "teacher": "41",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "CALNUM",
+                            "teacher": "35",
+                            "aulas": 3
+                        },
+                        {
+                            "name": "PI5",
+                            "teacher": "27",
+                            "aulas": 1
+                        }
+                    ]
+                },
+                {
+                    "turma": 6,
+                    "segunda": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "terca": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "quarta": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "quinta": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "sexta": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "sabado": [],
+                    "domingo": [],
+                    "materias": [
+                        {
+                            "name": "ESOF",
+                            "teacher": "48",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "PC",
+                            "teacher": "0",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "CONTROL",
+                            "teacher": "8",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "WEB2",
+                            "teacher": "51",
+                            "aulas": 5
+                        },
+                        {
+                            "name": "MICRO",
+                            "teacher": "56",
+                            "aulas": 6
+                        },
+                        {
+                            "name": "PI6",
+                            "teacher": "27",
+                            "aulas": 1
+                        },
+                        {
+                            "name": "MEC",
+                            "teacher": "5",
+                            "aulas": 2
+                        }
+                    ]
+                },
+                {
+                    "turma": 7,
+                    "segunda": [
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "terca": [
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "quarta": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "quinta": [
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "sexta": [
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "sabado": [],
+                    "domingo": [],
+                    "materias": [
+                        {
+                            "name": "ELETROPOT",
+                            "teacher": "13",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "PDM",
+                            "teacher": "32",
+                            "aulas": 6
+                        },
+                        {
+                            "name": "INSTA",
+                            "teacher": "6",
+                            "aulas": 3
+                        },
+                        {
+                            "name": "INSTRU",
+                            "teacher": "56",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "PI7",
+                            "teacher": "0",
+                            "aulas": 1
+                        },
+                        {
+                            "name": "FT",
+                            "teacher": "41",
+                            "aulas": 2
+                        },
+                        {
+                            "name": "REDES",
+                            "teacher": "26",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "MTC",
+                            "teacher": "0",
+                            "aulas": 3
+                        }
+                    ]
+                },
+                {
+                    "turma": 8,
+                    "segunda": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "terca": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "quarta": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "quinta": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "sexta": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "sabado": [],
+                    "domingo": [],
+                    "materias": [
+                        {
+                            "name": "PDI",
+                            "teacher": "42",
+                            "aulas": 3
+                        },
+                        {
+                            "name": "SD",
+                            "teacher": "58",
+                            "aulas": 4
+                        },
+                        {
+                            "name": "CG",
+                            "teacher": "0",
+                            "aulas": 5
+                        },
+                        {
+                            "name": "LFA",
+                            "teacher": "14",
+                            "aulas": 8
+                        },
+                        {
+                            "name": "RI",
+                            "teacher": "0",
+                            "aulas": 2
+                        },
+                        {
+                            "name": "PI8",
+                            "teacher": "0",
+                            "aulas": 1
+                        },
+                        {
+                            "name": "CLP",
+                            "teacher": "56",
+                            "aulas": 3
+                        },
+                        {
+                            "name": "ETICA",
+                            "teacher": "4",
+                            "aulas": 3
+                        }
+                    ]
+                },
+                {
+                    "turma": 9,
+                    "segunda": [
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "terca": [
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "quarta": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "quinta": [
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "sexta": [
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "sabado": [],
+                    "domingo": [],
+                    "materias": [
+                        {
+                            "name": "PSC",
+                            "teacher": "56",
+                            "aulas": 6
+                        },
+                        {
+                            "name": "IA",
+                            "teacher": "32",
+                            "aulas": 5
+                        },
+                        {
+                            "name": "CA",
+                            "teacher": "16",
+                            "aulas": 3
+                        },
+                        {
+                            "name": "GEST",
+                            "teacher": "4",
+                            "aulas": 2
+                        },
+                        {
+                            "name": "COMP",
+                            "teacher": "51",
+                            "aulas": 4
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "schedules": [
+        "07h10:08h00",
+        "08h00:08h50",
+        "08h50:09h40",
+        "09h50:10h40",
+        "10h40:11h30",
+        "11h30:12h20",
+        "13h00:13h50",
+        "13h50:14h40",
+        "14h40:15h30",
+        "15h40:16h30",
+        "16h30:17h20",
+        "17h20:18h10",
+        "19h00:19h50",
+        "19h50:20h40",
+        "20h50:21h40",
+        "21h40:22h30"
+    ],
+    "teachers": [
+        {
+            "name": "Ademir da Guia Oliveira",
+            "restriction": []
+        },
+        {
+            "name": "Adriano Eur\u00edpedes Medeiros Martins",
+            "restriction": []
+        },
+        {
+            "name": "Ana Cristina Borges Fiuza",
+            "restriction": []
+        },
+        {
+            "name": "Ana L\u00facia Ara\u00fajo Borges",
+            "restriction": []
+        },
+        {
+            "name": "Anderson Osvaldo Ribeiro",
+            "restriction": []
+        },
+        {
+            "name": "Andr\u00e9ia Crico dos Santos",
+            "restriction": []
+        },
+        {
+            "name": "Anelise dos Santos Mendon\u00e7a",
+            "restriction": []
+        },
+        {
+            "name": "Bruno Rodrigues de Oliveira",
+            "restriction": []
+        },
+        {
+            "name": "Camilo de Lelis Tosta Paula",
+            "restriction": []
+        },
+        {
+            "name": "Clidenor Ferreira de Ara\u00fajo Filho",
+            "restriction": []
+        },
+        {
+            "name": "Cristiane Corr\u00eaa Resende",
+            "restriction": []
+        },
+        {
+            "name": "Cristiane Guimar\u00e3es Morais",
+            "restriction": []
+        },
+        {
+            "name": "Daniel Caixeta",
+            "restriction": []
+        },
+        {
+            "name": "Daniela Resende Silva Orbolato",
+            "restriction": []
+        },
+        {
+            "name": "Danilo Bizinotto Borges",
+            "restriction": []
+        },
+        {
+            "name": "Denise Cust\u00f3dio",
+            "restriction": []
+        },
+        {
+            "name": "Diego Silva Batista de Sousa",
+            "restriction": []
+        },
+        {
+            "name": "Dirceu Fernando Ferreira",
+            "restriction": []
+        },
+        {
+            "name": "Walter Andrade de Freitas",
+            "restriction": []
+        },
+        {
+            "name": "Eduardo Augusto Silvestre",
+            "restriction": []
+        },
+        {
+            "name": "Elisa Norberto",
+            "restriction": []
+        },
+        {
+            "name": "Elson de Paula",
+            "restriction": []
+        },
+        {
+            "name": "Ernani Cl\u00e1udio Borges",
+            "restriction": []
+        },
+        {
+            "name": "Ernani Viriato de Melo",
+            "restriction": []
+        },
+        {
+            "name": "Frederico Miranda",
+            "restriction": []
+        },
+        {
+            "name": "Frederico Renato Gomes",
+            "restriction": []
+        },
+        {
+            "name": "Gustavo Finholt",
+            "restriction": []
+        },
+        {
+            "name": "Gustavo Marino Botta",
+            "restriction": []
+        },
+        {
+            "name": "H\u00e9lio Lima",
+            "restriction": []
+        },
+        {
+            "name": "Henrique de Oliveira Moreira",
+            "restriction": []
+        },
+        {
+            "name": "Hugo Leonardo Pereira Rufino",
+            "restriction": []
+        },
+        {
+            "name": "Jefferson Beethoven Martins",
+            "restriction": []
+        },
+        {
+            "name": "Johann Max Hofmann Magalh\u00e3es",
+            "restriction": []
+        },
+        {
+            "name": "Jorge\u00a0Alencar",
+            "restriction": []
+        },
+        {
+            "name": "Jos\u00e9\u00a0Ricardo\u00a0Gon\u00e7alves\u00a0Manzan",
+            "restriction": []
+        },
+        {
+            "name": "J\u00falio C\u00e9sar Ferreira",
+            "restriction": []
+        },
+        {
+            "name": "Kety Rosa Barros",
+            "restriction": []
+        },
+        {
+            "name": "Leandro Martins da Silva",
+            "restriction": []
+        },
+        {
+            "name": "Lidia Bononi",
+            "restriction": []
+        },
+        {
+            "name": "Livia Let\u00edcia Zanier Gomes",
+            "restriction": []
+        },
+        {
+            "name": "Luiz Pessoa Vicente Neto",
+            "restriction": []
+        },
+        {
+            "name": "Marcelo da Silva Barreiro",
+            "restriction": []
+        },
+        {
+            "name": "Marcelo Pansani Freitas",
+            "restriction": []
+        },
+        {
+            "name": "Marcelo Ponciano da Silva",
+            "restriction": []
+        },
+        {
+            "name": "M\u00e1rcia do Nascimento Portes",
+            "restriction": []
+        },
+        {
+            "name": "Marco Ant\u00f4nio Maciel Pereira",
+            "restriction": []
+        },
+        {
+            "name": "Mar\u00edlia Dias Ferreira",
+            "restriction": []
+        },
+        {
+            "name": "Mauro Borges Fran\u00e7a",
+            "restriction": []
+        },
+        {
+            "name": "Muriel",
+            "restriction": []
+        },
+        {
+            "name": "Paula Nakamoto",
+            "restriction": []
+        },
+        {
+            "name": "Rafael Godoi Orbolato",
+            "restriction": []
+        },
+        {
+            "name": "Raquel Bodart",
+            "restriction": []
+        },
+        {
+            "name": "Rayanne Marcia Finholdt Prado",
+            "restriction": []
+        },
+        {
+            "name": "Renato de Oliveira",
+            "restriction": []
+        },
+        {
+            "name": "Roberto Gil Rodrigues Almeida",
+            "restriction": []
+        },
+        {
+            "name": "Robson Borges Rodrigues",
+            "restriction": []
+        },
+        {
+            "name": "Rog\u00e9lio dos Reis Dias",
+            "restriction": []
+        },
+        {
+            "name": "Rog\u00e9rio Melo Nepomuceno",
+            "restriction": []
+        },
+        {
+            "name": "Rog\u00e9rio Rodrigues Lacerda Costa",
+            "restriction": []
+        },
+        {
+            "name": "Sandro",
+            "restriction": []
+        },
+        {
+            "name": "Substituto computa\u00e7\u00e3o",
+            "restriction": []
+        },
+        {
+            "name": "Silas",
+            "restriction": []
+        },
+        {
+            "name": "Substituto eletr\u00f4nica",
+            "restriction": []
+        },
+        {
+            "name": "Substituto Matem\u00e1tica",
+            "restriction": []
+        },
+        {
+            "name": "Thalita Mendes Resende",
+            "restriction": []
+        },
+        {
+            "name": "Vin\u00edcius Fonseca Maciel",
+            "restriction": []
+        },
+        {
+            "name": "Viviane Moretto da Silva Fuly",
+            "restriction": []
+        },
+        {
+            "name": "Walter",
+            "restriction": []
+        },
+        {
+            "name": "Wilma Maria Pereira",
+            "restriction": []
+        },
+        {
+            "name": "Aline Alves Ribeiro",
+            "restriction": []
+        }
+    ]
+}
