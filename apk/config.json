@@ -7,7 +7,56 @@
     "Escola": {
         "advanced": [
             3,
-            4
+            4,
+            50
+        ],
+        "turnos": [
+            {
+                "name": "matutino",
+                "iniciohora": 7,
+                "iniciomin": 10,
+                "fimhora": 12,
+                "fimmin": 20,
+                "aulas horas": [
+                    7,
+                    8,
+                    8,
+                    9,
+                    10,
+                    11
+                ],
+                "aulas minutos": [
+                    10,
+                    0,
+                    50,
+                    50,
+                    40,
+                    30
+                ]
+            },
+            {
+                "name": "vespertino",
+                "iniciohora": 13,
+                "iniciomin": 0,
+                "fimhora": 18,
+                "fimmin": 10,
+                "aulas horas": [
+                    13,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17
+                ],
+                "aulas minutos": [
+                    0,
+                    50,
+                    40,
+                    40,
+                    30,
+                    20
+                ]
+            }
         ]
     }
 }
