@@ -16,6 +16,51 @@ def center_window(win, width=400, height=300):
     
     win.geometry(f"{width}x{height}+{x}+{y}")  # Define tamanho e posição
 
+def materiaWindow(name):
+    new_root = tk.Tk()
+    new_root.title("Grade generator/Tela de configuração de matérias")
+    center_window(new_root, 350, 100)
+    def returnWindow():
+        new_root.destroy()
+        return False
+    def save():
+        with open("config.json", "r") as file:
+            data = json.load(file)
+            if "materias" in data[name]:
+                vet = data[name]['materias']
+            else:
+                vet = []
+        value = text_area.get("1.0", tk.END)
+        if value != "" and value not in vet:
+            vet.append(value)
+            data[name]['materias'] = vet
+            with open('config.json', 'w') as file:
+                json.dump(data, file, indent=4)
+    main_frame = tk.Frame(new_root)
+    main_frame.pack(expand=True)
+
+    new_frame = tk.Frame(main_frame, width=350, height=50)
+    new_frame.pack(pady=10)
+
+    grid_new_frame = tk.Frame(new_frame)
+    grid_new_frame.pack(pady=5)
+
+    tk.Label(grid_new_frame, text="Nome:").pack(side=tk.LEFT)
+
+    text_area = tk.Text(grid_new_frame, height=1, width=16)
+    text_area.pack(side=tk.LEFT)
+
+    bottom_frame = tk.Frame(new_root)
+    bottom_frame.pack(fill=tk.X, side=tk.BOTTOM, pady=10)
+
+    btn_voltar = tk.Button(bottom_frame, text="Voltar", command=returnWindow, width=10)
+    btn_voltar.pack(side=tk.LEFT, padx=20)    
+
+    btn_proximo = tk.Button(bottom_frame, text="Salvar", command=save, width=10)
+    btn_proximo.pack(side=tk.RIGHT, padx=20)
+
+    new_root.mainloop()
+
 def addAulaWindow(name, num_option):
     new_root = tk.Tk()
     new_root.title("Grade generator/Tela de criação de aula")
@@ -379,11 +424,13 @@ def savedWindow(name):
             advancedWindow(name)
         elif text == "Turnos":
             turnosWindow(name)
+        elif text == "Matérias":
+            materiaWindow(name)
 
     main_frame = tk.Frame(new_root)
     main_frame.pack(expand=True)
 
-    btn_labels = ["Avançado", "Turnos", "Botão 3", "Botão 4", "Botão 5", "Botão 6"]
+    btn_labels = ["Avançado", "Turnos", "Matérias", "Botão 4", "Botão 5", "Botão 6"]
     buttons = []
 
     button_grid = tk.Frame(main_frame)

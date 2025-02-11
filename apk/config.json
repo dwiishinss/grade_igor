@@ -1,10 +1,10 @@
 {
     "files": [
+        "IFTM",
         "",
-        "Escola",
         ""
     ],
-    "Escola": {
+    "IFTM": {
         "advanced": [
             3,
             4,
@@ -12,7 +12,7 @@
         ],
         "turnos": [
             {
-                "name": "matutino",
+                "name": "Matutino",
                 "iniciohora": 7,
                 "iniciomin": 10,
                 "fimhora": 12,
@@ -35,7 +35,7 @@
                 ]
             },
             {
-                "name": "vespertino",
+                "name": "Vespertino",
                 "iniciohora": 13,
                 "iniciomin": 0,
                 "fimhora": 18,
@@ -56,6 +56,293 @@
                     30,
                     20
                 ]
+            }
+        ],
+        "materias": [
+            "Algoritmos e Programa\u00e7\u00e3o",
+            "C\u00e1lculo Diferencial e Integral I",
+            "Eletricidade Experimental",
+            "Geometria Anal\u00edtica",
+            "Introdu\u00e7\u00e3o \u00e0 Engenharia",
+            "Introdu\u00e7\u00e3o \u00e0 L\u00f3gica Matem\u00e1tica",
+            "Matem\u00e1tica Discreta",
+            "Projeto Interdisciplinar de Engenharia I",
+            "\u00c1lgebra Linear",
+            "C\u00e1lculo Diferencial e Integral II",
+            "Circuitos El\u00e9tricos em Corrente Cont\u00ednua",
+            "Estruturas de Dados",
+            "F\u00edsica Geral e Experimental I",
+            "Probabilidade e Estat\u00edstica",
+            "Qu\u00edmica Tecnol\u00f3gica",
+            "Projeto Interdisciplinar de Engenharia II",
+            "Arquitetura e Organiza\u00e7\u00e3o de Computadores",
+            "C\u00e1lculo Diferencial e Integral III",
+            "Circuitos El\u00e9tricos em Corrente Alternada e Trif\u00e1sico",
+            "Desenho T\u00e9cnico",
+            "F\u00edsica Geral e Experimental II",
+            "Materiais El\u00e9tricos e Dispositivos",
+            "Pesquisa e Ordena\u00e7\u00e3o",
+            "Projeto Interdisciplinar de Engenharia III",
+            "Bancos de Dados",
+            "C\u00e1lculo Diferencial e Integral IV",
+            "Eletromagnetismo",
+            "Eletr\u00f4nica I",
+            "F\u00edsica Geral e Experimental III",
+            "Programa\u00e7\u00e3o Orientada a Objetos e Visual",
+            "Projeto Interdisciplinar de Engenharia IV",
+            "C\u00e1lculo Num\u00e9rico\u00a0",
+            "Convers\u00e3o de Energia",
+            "Eletr\u00f4nica II",
+            "Sinais e Sistemas",
+            "Sistemas Digitais",
+            "Sistemas Operacionais",
+            "Programa\u00e7\u00e3o Web I",
+            "Projeto Interdisciplinar de Engenharia V",
+            "Engenharia de Software",
+            "Microprocessadores e Microcontroladores",
+            "Princ\u00edpios de Comunica\u00e7\u00e3o",
+            "Programa\u00e7\u00e3o Web II",
+            "Sistemas de Controle",
+            "Mec\u00e2nica dos Materiais",
+            "Projeto Interdisciplinar de Engenharia VI",
+            "Eletr\u00f4nica de Pot\u00eancia",
+            "Fen\u00f4menos de transporte",
+            "Instala\u00e7\u00f5es el\u00e9tricas",
+            "Instrumenta\u00e7\u00e3o e controle de processos",
+            "Programa\u00e7\u00e3o para dispositivos m\u00f3veis",
+            "Redes de comunica\u00e7\u00e3o",
+            "Metodologia de Trabalho Cient\u00edfico",
+            "Projeto Interdisciplinar de Engenharia VII",
+            "Computa\u00e7\u00e3o Gr\u00e1fica",
+            "Controladores Program\u00e1veis",
+            "\u00c9tica e Legisla\u00e7\u00e3o",
+            "Linguagens Formais e Aut\u00f4matos",
+            "Processamento Digital de Imagens",
+            "Redes Industriais",
+            "Sistemas Distribu\u00eddos e de Tempo Real",
+            "Projeto Interdisciplinar de Engenharia VIII",
+            "Ci\u00eancias do ambiente",
+            "Compiladores",
+            "Gest\u00e3o Empresarial e Empreendedorismo",
+            "Intelig\u00eancia Artificial",
+            "Metodologia de Trabalho Cient\u00edfico",
+            "Projeto de Sistemas de Controle",
+            "Pr\u00e1tica de Pesquisa Orientada",
+            "Projeto Interdisciplinar de Engenharia IX",
+            "Supervisor de TCC",
+            "Supervisor de Atividades Complementares",
+            "Supervisor de Est\u00e1gio"
+        ],
+        "professores": [
+            {
+                "name": "Ademir da Guia Oliveira"
+            },
+            {
+                "name": "Adriano Eur\u00edpedes Medeiros Martins"
+            },
+            {
+                "name": "Ana Cristina Borges Fiuza"
+            },
+            {
+                "name": "Ana L\u00facia Ara\u00fajo Borges"
+            },
+            {
+                "name": "Anderson Osvaldo Ribeiro"
+            },
+            {
+                "name": "Andr\u00e9ia Crico dos Santos"
+            },
+            {
+                "name": "Anelise dos Santos Mendon\u00e7a"
+            },
+            {
+                "name": "Bruno Rodrigues de Oliveira"
+            },
+            {
+                "name": "Camilo de Lelis Tosta Paula"
+            },
+            {
+                "name": "Clidenor Ferreira de Ara\u00fajo Filho"
+            },
+            {
+                "name": "Cristiane Corr\u00eaa Resende"
+            },
+            {
+                "name": "Cristiane Guimar\u00e3es Morais"
+            },
+            {
+                "name": "Daniel Caixeta"
+            },
+            {
+                "name": "Daniela Resende Silva Orbolato"
+            },
+            {
+                "name": "Danilo Bizinotto Borges"
+            },
+            {
+                "name": "Denise Cust\u00f3dio"
+            },
+            {
+                "name": "Diego Silva Batista de Sousa"
+            },
+            {
+                "name": "Dirceu Fernando Ferreira"
+            },
+            {
+                "name": "Walter Andrade de Freitas"
+            },
+            {
+                "name": "Eduardo Augusto Silvestre"
+            },
+            {
+                "name": "Elisa Norberto"
+            },
+            {
+                "name": "Elson de Paula"
+            },
+            {
+                "name": "Ernani Cl\u00e1udio Borges"
+            },
+            {
+                "name": "Ernani Viriato de Melo"
+            },
+            {
+                "name": "Frederico Miranda"
+            },
+            {
+                "name": "Frederico Renato Gomes"
+            },
+            {
+                "name": "Gustavo Finholt"
+            },
+            {
+                "name": "Gustavo Marino Botta"
+            },
+            {
+                "name": "H\u00e9lio Lima"
+            },
+            {
+                "name": "Henrique de Oliveira Moreira"
+            },
+            {
+                "name": "Hugo Leonardo Pereira Rufino"
+            },
+            {
+                "name": "Jefferson Beethoven Martins"
+            },
+            {
+                "name": "Johann Max Hofmann Magalh\u00e3es"
+            },
+            {
+                "name": "Jorge Alencar"
+            },
+            {
+                "name": "Jos\u00e9 Ricardo Gon\u00e7alves Manzan"
+            },
+            {
+                "name": "J\u00falio C\u00e9sar Ferreira"
+            },
+            {
+                "name": "Kety Rosa Barros"
+            },
+            {
+                "name": "Leandro Martins da Silva"
+            },
+            {
+                "name": "Lidia Bononi"
+            },
+            {
+                "name": "Livia Let\u00edcia Zanier Gomes"
+            },
+            {
+                "name": "Luiz Pessoa Vicente Neto"
+            },
+            {
+                "name": "Marcelo da Silva Barreiro"
+            },
+            {
+                "name": "Marcelo Pansani Freitas"
+            },
+            {
+                "name": "Marcelo Ponciano da Silva"
+            },
+            {
+                "name": "M\u00e1rcia do Nascimento Portes"
+            },
+            {
+                "name": "Marco Ant\u00f4nio Maciel Pereira"
+            },
+            {
+                "name": "Mar\u00edlia Dias Ferreira"
+            },
+            {
+                "name": "Mauro Borges Fran\u00e7a"
+            },
+            {
+                "name": "Muriel"
+            },
+            {
+                "name": "Paula Nakamoto"
+            },
+            {
+                "name": "Rafael Godoi Orbolato"
+            },
+            {
+                "name": "Raquel Bodart"
+            },
+            {
+                "name": "Rayanne Marcia Finholdt Prado"
+            },
+            {
+                "name": "Renato de Oliveira"
+            },
+            {
+                "name": "Roberto Gil Rodrigues Almeida"
+            },
+            {
+                "name": "Robson Borges Rodrigues"
+            },
+            {
+                "name": "Rog\u00e9lio dos Reis Dias"
+            },
+            {
+                "name": "Rog\u00e9rio Melo Nepomuceno"
+            },
+            {
+                "name": "Rog\u00e9rio Rodrigues Lacerda Costa"
+            },
+            {
+                "name": "Sandro"
+            },
+            {
+                "name": "Substituto computa\u00e7\u00e3o"
+            },
+            {
+                "name": "Silas"
+            },
+            {
+                "name": "Substituto eletr\u00f4nica"
+            },
+            {
+                "name": "Substituto Matem\u00e1tica"
+            },
+            {
+                "name": "Thalita Mendes Resende"
+            },
+            {
+                "name": "Vin\u00edcius Fonseca Maciel"
+            },
+            {
+                "name": "Viviane Moretto da Silva Fuly"
+            },
+            {
+                "name": "Walter"
+            },
+            {
+                "name": "Wilma Maria Pereira"
+            },
+            {
+                "name": "Aline Alves Ribeiro"
             }
         ]
     }
