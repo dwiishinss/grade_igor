@@ -319,11 +319,11 @@ def advancedWindow(name):
     with open("config.json", "r") as file:
         data = json.load(file)
         if "advanced" not in data[name]:
-            advanced = [3, 4, 50]
+            advanced = [4, 50]
             data[name]["advanced"] = advanced
         else:
             advanced = data[name]["advanced"]
-            while len(advanced) < 3:
+            while len(advanced) < 2:
                 advanced.append(-1)
     new_root = tk.Tk()
     new_root.title("Grade generator/Tela de configurações avançadas")
@@ -332,12 +332,10 @@ def advancedWindow(name):
     def returnWindow():
         new_root.destroy()
     def save():
-        user_input_min = text_area_min.get("1.0", tk.END).strip()
         user_input_max = text_area_max.get("1.0", tk.END).strip()
         user_input_hora_aula = text_area_hora_aula.get("1.0", tk.END).strip()
-        advanced[0] = int(user_input_min) if user_input_min!="" else 3
-        advanced[1] = int(user_input_max) if user_input_max!="" else 4
-        advanced[2] = int(user_input_hora_aula) if user_input_hora_aula!="" else 50
+        advanced[0] = int(user_input_max) if user_input_max!="" else 4
+        advanced[1] = int(user_input_hora_aula) if user_input_hora_aula!="" else 50
         with open("config.json", "r") as file:
             data = json.load(file)
         data[name]["advanced"] = advanced
