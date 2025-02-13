@@ -17,9 +17,38 @@ def readJson(arquive_name, save):
                 Turnos(name, inicio, fim, aulas)
             )
         materias = data[save]["materias"]
+        professores = []
         for i in data[save]["professores"]:
             name = i["name"]
             restriction = i[""]
+            professores.append(Professor(name, restriction))
+        cursos = []
+        for i in data[save]["cursos"]:
+            seg = i["turmas"][0]["segunda"]
+            ter = i["turmas"][0]["terca"]
+            qua = i["turmas"][0]["quarta"]
+            qui = i["turmas"][0]["quinta"]
+            sex = i["turmas"][0]["sexta"]
+            sab = i["turmas"][0]["sabado"]
+            dom = i["turmas"][0]["domingo"]
+            turno = [seg, ter, qua, qui, sex, sab, dom]
+            turmas = []
+            for j in range(1, len(i["turmas"])):
+                materias = []
+                for k in i["turmas"][j]["materias"]:
+                    materias.append(Materia(k["name"], int(k["teacher"]), k["aulas"]))
+                seg = i["turmas"][j]["segunda"]
+                ter = i["turmas"][j]["terca"]
+                qua = i["turmas"][j]["quarta"]
+                qui = i["turmas"][j]["quinta"]
+                sex = i["turmas"][j]["sexta"]
+                sab = i["turmas"][j]["sabado"]
+                dom = i["turmas"][j]["domingo"]
+                turnoTurma = [seg, ter, qua, qui, sex, sab, dom]
+                turmas.append(Turma(turnoTurma, materias))
+            cursos.append(Curso(i["name"], turno, turmas))
+        config = Config(maxMat, tempAula, turnos, materias, professores, cursos)
+        return config
 
 class Config:
     def __init__(self, maxMat, tempAula, turnos, materias, professores, cursos):
