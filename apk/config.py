@@ -11,7 +11,7 @@ def readJson(arquive_name, save):
             inicio = i["iniciohora"]*60 + i["iniciomin"]
             fim = i["fimhora"]*60 + i["fimmin"]
             aulas = []
-            for j in range(i["aulas horas"]):
+            for j in range(len(i["aulas horas"])):
                 aulas.append(i["aulas horas"][j]*60 + i["aulas minutos"][j])
             turnos.append(
                 Turnos(name, inicio, fim, aulas)
@@ -20,7 +20,7 @@ def readJson(arquive_name, save):
         professores = []
         for i in data[save]["professores"]:
             name = i["name"]
-            restriction = i[""]
+            restriction = i["restriction"]
             professores.append(Professor(name, restriction))
         cursos = []
         for i in data[save]["cursos"]:
