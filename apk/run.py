@@ -1,4 +1,6 @@
 import config
+import AI_first_step as AI1
 
 data = config.readJson("config.json", "IFTM")
-print(data)
+
+individuo = AI1.Individuo(data)
