@@ -3,6 +3,7 @@ import math
 
 class Individuo:
     def __init__(self, config):
+        self.fit = 0
         self.grade = []
         for i in range(len(config.cursos)):
             curso = []
@@ -35,5 +36,29 @@ class Individuo:
                     else:
                         self.grade[i][j][turno][list(self.grade[i][j][turno].keys())[0]].append(materias[k])
                         
-class gen:
-    def __init__(self, individuos, gens):
+class Gen:
+    def __init__(self, config, individuos, gens):
+        self.individuos = []
+        self.config = config
+        self.lenIndividuos = individuos
+        for i in range(individuos):
+            individuo = Individuo(config)
+            self.individuos.append(individuo)
+    def calcula_fit(self):
+        for ind in range(self.lenIndividuos):
+            individuo = self.individuos[ind]
+            fit = 0
+            fitNumAulas=0
+            for i in range(len(self.config.cursos)):
+                for j in range(len(self.config.cursos[i].turmas)):
+                    for k in range(len(self.config.cursos[i].turmas[j].turnos)):
+                        for n in individuo.grade[i][j][k]:
+                            aulas = 0
+                            for v in individuo.grade[i][j][k][n]:
+                                aulas+=v.aula
+                            for v in self.config.turnos:
+                                if v.name == n:
+                                    if aulas-len(v.aulas)>0:
+                                        fitNumAulas+=aulas-len(v.aulas)
+            fit-=fitNumAulas
+            self.individuos[ind].fit = fit
