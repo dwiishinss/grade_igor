@@ -14,7 +14,7 @@ thin_border = Border(
 
 header_font = Font(bold=True, color="FFFFFF")
 header_fill = PatternFill(fill_type="solid", start_color="555555")
-header_alignment = Alignment(horizontal="center", vertical="center") 
+header_alignment = Alignment(horizontal="center", vertical="center", wrap_text=True) 
 header_horario_alignment = Alignment(horizontal="center", vertical="center", wrap_text=True)
 
 body_font = Font(bold=False, color="000000")
@@ -35,6 +35,7 @@ def init_xlsm(config, grade):
         books[i]['A1'].font = header_font
         books[i]['A1'].fill = header_fill
         books[i]['A1'].alignment = header_alignment
+        books[i]['A1'].border = thin_border
         books[i].merge_cells("A1:A2")
 
         index = 1
@@ -44,13 +45,15 @@ def init_xlsm(config, grade):
             books[i][start].font = header_font
             books[i][start].fill = header_fill
             books[i][start].alignment = header_alignment
+            books[i][start].border = thin_border
             for k in config.turnos:
                 for l in k.aulas:
                     il = "%s2" % getLetter(index)
-                    books[i][il] = f'{l//60:02d}:{l%60:02d} - {(l+config.tempAula)//60:02d}:{(l+config.tempAula)%60:02d}'
+                    books[i][il] = f'{l//60:02d}:{l%60:02d}\n{(l+config.tempAula)//60:02d}:{(l+config.tempAula)%60:02d}'
                     books[i][il].font = header_font
                     books[i][il].fill = header_fill
                     books[i][il].alignment = header_alignment
+                    books[i][il].border = thin_border
                     index+=1
             books[i].merge_cells(f'{start}:{"%s1" % getLetter(index-1)}')
         
@@ -59,22 +62,49 @@ def init_xlsm(config, grade):
             books[i][f'A{j+3}'].font = header_font
             books[i][f'A{j+3}'].fill = header_fill
             books[i][f'A{j+3}'].alignment = header_alignment
+            books[i][f'A{j+3}'].border = thin_border
+            index = 1
+            for k in range(len(grade[i][j])):
+                for l in grade[i][j][k]:
+                    # for turn in config.turnos:
+                        for m in grade[i][j][k][l]:
+                            # if turn.name == l:
+                            if True:
+                                if m.name != "null":
+                                    for n in range(m.aula):
+                                        books[i][f'{getLetter(index)}{j+3}'] = f'{m.name}'
+                                        books[i][f'{getLetter(index)}{j+3}'].font = body_font
+                                        books[i][f'{getLetter(index)}{j+3}'].fill = body_fill
+                                        books[i][f'{getLetter(index)}{j+3}'].alignment = body_alignment
+                                        books[i][f'{getLetter(index)}{j+3}'].border = thin_border
+                                        index+=1
+                                else:
+                                    books[i][f'{getLetter(index)}{j+3}'] = f'-'
+                                    books[i][f'{getLetter(index)}{j+3}'].font = body_font
+                                    books[i][f'{getLetter(index)}{j+3}'].fill = body_fill
+                                    books[i][f'{getLetter(index)}{j+3}'].alignment = body_alignment
+                                    books[i][f'{getLetter(index)}{j+3}'].border = thin_border
+                                    index+=1
+                            else:
+                                for aulas in range(len(turn.aulas)):
+                                    index+=1
+                    
 
     
     for sheet in books:
-        for col in sheet.iter_cols():  # Usa iter_cols para percorrer colunas corretamente
+        for col in sheet.iter_cols():
             max_length = 0
-            col_letter = None  # Inicializa a variável para evitar erros
+            col_letter = None
             
             for cell in col:
-                if isinstance(cell, MergedCell) or cell.value is None:  # Ignora células mescladas e vazias
+                if isinstance(cell, MergedCell) or cell.value is None:
                     continue
-                if col_letter is None:  # Define a letra da coluna na primeira célula válida
+                if col_letter is None:
                     col_letter = cell.column_letter
                 max_length = max(max_length, len(str(cell.value)))
 
-            if col_letter:  # Define a largura apenas para colunas válidas
-                sheet.column_dimensions[col_letter].width = max_length + 2  # Adiciona uma margem
+            if col_letter:
+                sheet.column_dimensions[col_letter].width = max_length + 2 
 
 
 
