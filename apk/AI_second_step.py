@@ -1,0 +1,165 @@
+import math
+import random
+
+class Individuo:
+    def __init__(self, config):
+        self.fit = 0
+        self.grade = []
+        for i in range(len(config.grade)):
+            curso = []
+            for j in range(len(config.grade[i])):
+                turma = []
+                for k in range(len(config.grade[i][j])):
+                    aux = {}
+                    for l in config.grade[i][j][k]:
+                        aux[l] = []
+                        for m in config.grade[i][j][k][l]:
+                            aux[l].append(m)       
+                    turma.append(aux)
+                curso.append(turma)
+            self.grade.append(curso)
+
+class Gen:
+    def __init__(self, config, individuos, gens, relation):
+        self.individuos = []
+        self.config = config
+        self.lenIndividuos = individuos
+        self.gens = gens
+        self.relation = relation
+        for i in range(individuos):
+            individuo = Individuo(config)
+            self.individuos.append(individuo)
+
+    def calcula_fit(self):
+        for ind in range(self.lenIndividuos):
+            individuo = self.individuos[ind]
+            fit = 0
+            fitNumAulas=0
+            for i in range(len(self.config.cursos)):
+                for j in range(len(self.config.cursos[i].turmas)):
+                    for k in range(len(self.config.cursos[i].turmas[j].turnos)):
+                        for n in individuo.grade[i][j][k]:
+                            aulas = 0
+                            for v in individuo.grade[i][j][k][n]:
+                                aulas+=v.aula
+                            for v in self.config.turnos:
+                                if v.name == n:
+                                    if aulas-len(v.aulas)>0:
+                                        fitNumAulas+=aulas-len(v.aulas)
+            fit-=fitNumAulas
+            self.individuos[ind].fit = fit
+
+    def order(self):
+        individuosAux = []
+        count = len(self.individuos)
+        for i in range(count):
+            maxFit = 0
+            for j in range(len(self.individuos)):
+                if self.individuos[maxFit].fit < self.individuos[j].fit:
+                    maxFit = j
+            individuosAux.append(self.individuos[maxFit])
+            self.individuos.pop(maxFit)
+        self.individuos = individuosAux
+    
+    
+    def select_father(self):
+        fathers = []
+        numFathers = int(len(self.individuos)*self.relation)
+        for i in range(numFathers):
+            fathers.append(self.individuos[i])
+        return fathers
+    
+    def new_gen(self, fathers):
+        newGen = []
+        numFathers = int(self.lenIndividuos*self.relation)
+        numChild = self.lenIndividuos-numFathers
+        numChild /= numFathers
+        numChild = math.ceil(numChild)
+        for i in range(numFathers):
+            newGen.append(fathers[i])
+        for i in range(numFathers):
+            for j in range(numChild):
+                if len(newGen) >= self.lenIndividuos:
+                    break
+                else:
+                    child = self.copy_father(fathers[i])
+                    mutate = random.randint(0, 100)
+                    curso = random.randint(0,len(self.config.cursos)-1)
+                    # while curso not in fathers[i].errors_curso:
+                    #     curso = random.randint(0,len(self.config.cursos)-1)
+                    turma = random.randint(0,len(self.config.cursos[curso].turmas)-1)
+                    # while turma not in fathers[i].errors_turma:
+                    #     turma = random.randint(0,len(self.config.cursos[curso].turmas)-1)
+                    turno = random.randint(0,len(self.config.cursos[curso].turmas[turma].turnos)-1)
+                    while len(child.grade[curso][turma][turno]) == 0:
+                        turno = random.randint(0,len(self.config.cursos[curso].turmas[turma].turnos)-1)
+                    time = random.choice(list(child.grade[curso][turma][turno].keys()))
+                    while len(child.grade[curso][turma][turno][time]) == 0:
+                        turno = random.randint(0,len(self.config.cursos[curso].turmas[turma].turnos)-1)
+                        while len(child.grade[curso][turma][turno]) == 0:
+                            turno = random.randint(0,len(self.config.cursos[curso].turmas[turma].turnos)-1)
+                        time = random.choice(list(child.grade[curso][turma][turno].keys()))
+                    materia1 = random.randint(0, len(child.grade[curso][turma][turno][time])-1)
+                    materia2 = random.randint(0, len(child.grade[curso][turma][turno][time])-1)
+                    while materia1 == materia2:
+                        materia2 = random.randint(0, len(child.grade[curso][turma][turno][time])-1)
+                    aux = child.grade[curso][turma][turno][time][materia1]
+                    child.grade[curso][turma][turno][time][materia1] = child.grade[curso][turma][turno][time][materia2]
+                    child.grade[curso][turma][turno][time][materia2] = aux
+                    newGen.append(child)
+        self.individuos = newGen
+
+    
+    def copy_father(self, father):
+        child = Individuo(self.config)
+        for i in range(len(self.config.cursos)):
+            for j in range(len(self.config.cursos[i].turmas)):
+                for k in range(len(self.config.cursos[i].turmas[j].turnos)):
+                    for n in father.grade[i][j][k]:
+                        aux = []
+                        for v in father.grade[i][j][k][n]:
+                            aux.append(v)
+                        child.grade[i][j][k][n] = aux
+        return child
+    
+    
+    def train(self):
+        ev = 1
+        self.calcula_fit()
+        self.order()
+        for i in range(self.gens):
+            fathers = self.select_father()
+            self.new_gen(fathers)
+            self.calcula_fit()
+            self.order()
+            if self.individuos[0].fit == 0:
+                break
+            if i >= self.gens*(ev/20):
+                bar = ''.join(["|"]*ev)
+                line = ''.join(["-"]*(20-ev))
+                print(f"Step 2: {bar}{line}{ev*5}%")
+                print(self.individuos[0].fit)
+                ev+=1
+                # a = input()
+        bar = ''.join(["|"]*20)
+        print(f"Step 2: {bar}100%")
+        best = self.individuos[0]
+        print(best.fit)
+        # for i in range(len(best.grade)):
+        #     print(f'curso {i}:')
+        #     for j in range(len(best.grade[i])):
+        #         print(f'turma {j}:')
+        #         for k in range(len(best.grade[i][j])):
+        #             print(f'dia {k}:')
+        #             for n in best.grade[i][j][k]:
+        #                 for v in self.config.turnos:
+        #                     if v.name == n:
+        #                         print(f'aulas max: {len(v.aulas)}')
+        #                 aulas = 0
+        #                 for v in best.grade[i][j][k][n]:
+        #                     print(f'{v.name}:{v.aula}', end=' ')
+        #                 print()
+        # print(best.fit)
+        # print(best.errors_turma)
+
+        return best

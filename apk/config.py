@@ -1,4 +1,39 @@
 import json
+import math
+
+def start_grade(cursos, maxMat):
+    grade = []
+    for i in range(len(cursos)):
+        curso = []
+        for j in range(len(cursos[i].turmas)):
+            turma = []
+            for k in range(len(cursos[i].turmas[j].turnos)):
+                aux = {}
+                for l in range(len(cursos[i].turmas[j].turnos[k])):
+                    aux[cursos[i].turmas[j].turnos[k][l]] = []
+                turma.append(aux)
+            curso.append(turma)
+        grade.append(curso)
+    for i in range(len(grade)):
+        for j in range(len(grade[i])):
+            materias = cursos[i].turmas[j].materias
+            k = 0
+            while(k < len(materias)):
+                if materias[k].aula > maxMat:
+                    materia = Materia(materias[k].name, materias[k].professor, math.floor(materias[k].aula/2))
+                    materias[k].aula = math.ceil(materias[k].aula/2)
+                    materias.append(materia)
+                else:
+                    k+=1
+            for k in range(len(materias)):
+                turno = 0
+                while(len(grade[i][j][turno]) == 0 and turno<len(grade[i][j])):
+                    turno+=1
+                if turno == len(grade[i][j]):
+                    print("error")
+                else:
+                    grade[i][j][turno][list(grade[i][j][turno].keys())[0]].append(materias[k])
+    return grade
 
 def readJson(arquive_name, save):
     with open(arquive_name, "r") as arquive:
@@ -47,17 +82,43 @@ def readJson(arquive_name, save):
                 turnoTurma = [seg, ter, qua, qui, sex, sab, dom]
                 turmas.append(Turma(turnoTurma, materias))
             cursos.append(Curso(i["name"], turno, turmas))
-        config = Config(maxMat, tempAula, turnos, materias, professores, cursos)
+        grade = start_grade(cursos, maxMat)
+        config = Config(maxMat, tempAula, turnos, materias, professores, cursos, grade)
         return config
 
 class Config:
-    def __init__(self, maxMat, tempAula, turnos, materias, professores, cursos):
+    def __init__(self, maxMat, tempAula, turnos, materias, professores, cursos, grade):
         self.maxMat = maxMat
         self.tempAula = tempAula
         self.turnos = turnos
         self.materias = materias
         self.professores = professores
         self.cursos = cursos
+        self.grade = grade
+    def finish_grade(self, grade):
+        newgrade = []
+        for i in range(len(self.cursos)):
+            curso = []
+            for j in range(len(self.cursos[i].turmas)):
+                turma = []
+                for k in range(len(self.cursos[i].turmas[j].turnos)):
+                    aux = {}
+                    for l in range(len(self.cursos[i].turmas[j].turnos[k])):
+                        key = self.cursos[i].turmas[j].turnos[k][l]
+                        aux[key] = []
+                        aulas = 0
+                        for m in grade[i][j][k][key]:
+                            aulas += m.aula
+                            aux[key].append(m)
+                        for m in self.turnos:
+                            if m.name == key:
+                                aulasAdd = len(m.aulas)-aulas
+                                for count in range(aulasAdd):
+                                    aux[key].append(Materia('null', -1, 1))
+                    turma.append(aux)
+                curso.append(turma)
+            newgrade.append(curso)
+        self.grade = newgrade
 
 class Turnos:
     def __init__(self, name, start, end, aulas):
