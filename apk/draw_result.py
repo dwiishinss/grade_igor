@@ -19,7 +19,7 @@ header_horario_alignment = Alignment(horizontal="center", vertical="center", wra
 
 body_font = Font(bold=False, color="000000")
 body_fill = PatternFill(fill_type="solid", start_color="CCCCCC")
-body_alignment = Alignment(horizontal="center", vertical="center") 
+body_alignment = Alignment(horizontal="center", vertical="center", wrap_text=True) 
 
 def init_xlsm(config, grade):
     size = len(grade)
@@ -65,14 +65,22 @@ def init_xlsm(config, grade):
             books[i][f'A{j+3}'].border = thin_border
             index = 1
             for k in range(len(grade[i][j])):
+                if len(grade[i][j][k]) == 0:
+                    for turn in config.turnos:
+                        for aulas in range(len(turn.aulas)):
+                            books[i][f'{getLetter(index)}{j+3}'] = f'-'
+                            books[i][f'{getLetter(index)}{j+3}'].font = body_font
+                            books[i][f'{getLetter(index)}{j+3}'].fill = body_fill
+                            books[i][f'{getLetter(index)}{j+3}'].alignment = body_alignment
+                            books[i][f'{getLetter(index)}{j+3}'].border = thin_border
+                            index+=1
                 for l in grade[i][j][k]:
-                    # for turn in config.turnos:
-                        for m in grade[i][j][k][l]:
-                            # if turn.name == l:
-                            if True:
+                    for turn in config.turnos:
+                        if turn.name == l:
+                            for m in grade[i][j][k][l]:
                                 if m.name != "null":
                                     for n in range(m.aula):
-                                        books[i][f'{getLetter(index)}{j+3}'] = f'{m.name}'
+                                        books[i][f'{getLetter(index)}{j+3}'] = f'{m.name}\n{config.professores[m.professor].name.split(' ')[0]}'
                                         books[i][f'{getLetter(index)}{j+3}'].font = body_font
                                         books[i][f'{getLetter(index)}{j+3}'].fill = body_fill
                                         books[i][f'{getLetter(index)}{j+3}'].alignment = body_alignment
@@ -85,9 +93,14 @@ def init_xlsm(config, grade):
                                     books[i][f'{getLetter(index)}{j+3}'].alignment = body_alignment
                                     books[i][f'{getLetter(index)}{j+3}'].border = thin_border
                                     index+=1
-                            else:
-                                for aulas in range(len(turn.aulas)):
-                                    index+=1
+                        else:
+                            for aulas in range(len(turn.aulas)):
+                                books[i][f'{getLetter(index)}{j+3}'] = f'-'
+                                books[i][f'{getLetter(index)}{j+3}'].font = body_font
+                                books[i][f'{getLetter(index)}{j+3}'].fill = body_fill
+                                books[i][f'{getLetter(index)}{j+3}'].alignment = body_alignment
+                                books[i][f'{getLetter(index)}{j+3}'].border = thin_border
+                                index+=1
                     
 
     

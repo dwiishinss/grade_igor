@@ -41,12 +41,19 @@ class Gen:
             cursos = []
             turmas = []
             fitNumAulas=0
+            fitReplicaAulas=0
+            fitMultiProfs=0
             for i in range(len(self.config.cursos)):
                 for j in range(len(self.config.cursos[i].turmas)):
                     for k in range(len(self.config.cursos[i].turmas[j].turnos)):
                         for n in individuo.grade[i][j][k]:
+                            vals = []
                             aulas = 0
                             for v in individuo.grade[i][j][k][n]:
+                                if v.name not in vals:
+                                    vals.append(v.name)
+                                else:
+                                    fitReplicaAulas+=1
                                 aulas+=v.aula
                             for v in self.config.turnos:
                                 if v.name == n:
@@ -54,9 +61,28 @@ class Gen:
                                         fitNumAulas+=aulas-len(v.aulas)
                                         cursos.append(i)
                                         turmas.append(j)
+
+            vals_prof={}
+            for day in range(7):
+                for v in self.config.turnos:
+                    vals_prof={}
+                    for i in range(len(self.config.cursos)):
+                        for j in range(len(self.config.cursos[i].turmas)):
+                            for k in range(len(self.config.cursos[i].turmas[j].turnos)):
+                                if day == k:
+                                    for n in individuo.grade[i][j][k]:
+                                        if n == v.name:
+                                            for z in individuo.grade[i][j][k][n]:
+                                                vals_prof.setdefault(z.professor, 0)
+                                                vals_prof[z.professor]+=z.aula 
+                    for z in vals_prof:
+                        if vals_prof[z]-len(v.aulas)>0:
+                            fitMultiProfs+=vals_prof[z]-len(v.aulas)
             individuo.errors_turma = turmas
             individuo.errors_curso = cursos
             fit-=fitNumAulas
+            fit-=fitReplicaAulas*2
+            fit-=fitMultiProfs*2
             self.individuos[ind].fit = fit
     
     
