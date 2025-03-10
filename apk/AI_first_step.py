@@ -61,7 +61,6 @@ class Gen:
                                         fitNumAulas+=aulas-len(v.aulas)
                                         cursos.append(i)
                                         turmas.append(j)
-
             vals_prof={}
             for day in range(7):
                 for v in self.config.turnos:
