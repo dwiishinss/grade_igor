@@ -80,7 +80,8 @@ def init_xlsm(config, grade):
                             for m in grade[i][j][k][l]:
                                 if m.name != "null":
                                     for n in range(m.aula):
-                                        books[i][f'{getLetter(index)}{j+3}'] = f'{m.name}\n{config.professores[m.professor-1].name.split(' ')[0]}'
+                                        aux = config.professores[m.professor-1].name.split(' ')[0]
+                                        books[i][f'{getLetter(index)}{j+3}'] = f'{m.name}\n{aux}'
                                         books[i][f'{getLetter(index)}{j+3}'].font = body_font
                                         books[i][f'{getLetter(index)}{j+3}'].fill = body_fill
                                         books[i][f'{getLetter(index)}{j+3}'].alignment = body_alignment

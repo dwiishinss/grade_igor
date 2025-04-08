@@ -5,6 +5,7 @@ class Individuo:
     def __init__(self, config):
         self.fit = 0
         self.grade = []
+        self.error_dias = [[]]*7
         for i in range(len(config.grade)):
             curso = []
             for j in range(len(config.grade[i])):
@@ -34,19 +35,35 @@ class Gen:
         for ind in range(self.lenIndividuos):
             individuo = self.individuos[ind]
             fit = 0
-            fitNumAulas=0
+            fitConflitoProfs=0
+            
+            professores = []
+            for i in range(len(self.config.professores)):
+                dias = []
+                for day in range(7):
+                    turnos = {}
+                    for turn in self.config.turnos:
+                        turnos[turn.name] = [0]*len(turn.aulas)   
+                    dias.append(turnos)
+                professores.append(dias)
             for i in range(len(self.config.cursos)):
                 for j in range(len(self.config.cursos[i].turmas)):
                     for k in range(len(self.config.cursos[i].turmas[j].turnos)):
+                        inicio = 0
                         for n in individuo.grade[i][j][k]:
-                            aulas = 0
-                            for v in individuo.grade[i][j][k][n]:
-                                aulas+=v.aula
-                            for v in self.config.turnos:
-                                if v.name == n:
-                                    if aulas-len(v.aulas)>0:
-                                        fitNumAulas+=aulas-len(v.aulas)
-            fit-=fitNumAulas
+                            for z in individuo.grade[i][j][k][n]:
+                                for cont in range(z.aula):
+                                    professores[z.professor][k][n][inicio] += 1
+                                    inicio+=1
+            for i in range(len(professores)):
+                for j in range(len(professores[i])):
+                    for k in self.config.turnos:
+                        for l in range(len(professores[i][j][k.name])):
+                            if professores[i][j][k.name][l] > 1:
+                                if k.name not in individuo.error_dias[j]:
+                                    individuo.error_dias[j].append(k.name)
+                                fitConflitoProfs+=professores[i][j][k.name][l]-1
+            fit-=fitConflitoProfs
             self.individuos[ind].fit = fit
 
     def order(self):
@@ -84,17 +101,56 @@ class Gen:
                 else:
                     child = self.copy_father(fathers[i])
                     mutate = random.randint(0, 100)
-                    curso = random.randint(0,len(self.config.cursos)-1)
-                    # while curso not in fathers[i].errors_curso:
+                    # turno = random.randint(0,6)
+                    # while len(fathers[i].error_dias[turno]) == 0:
+                    #     turno = random.randint(0,6)
+                    # time = random.choice(fathers[i].error_dias[turno])
+                    # curso = random.randint(0,len(self.config.cursos)-1)
+                    # turma = random.randint(0,len(self.config.cursos[curso].turmas)-1)
+                    # while len(child.grade[curso][turma][turno]) == 0:
+                    #     turno = random.randint(0,6)
+                    #     while len(fathers[i].error_dias[turno]) == 0:
+                    #         turno = random.randint(0,6)
+                    #     time = random.choice(fathers[i].error_dias[turno])
                     #     curso = random.randint(0,len(self.config.cursos)-1)
-                    turma = random.randint(0,len(self.config.cursos[curso].turmas)-1)
-                    # while turma not in fathers[i].errors_turma:
                     #     turma = random.randint(0,len(self.config.cursos[curso].turmas)-1)
+                    # while time not in list(child.grade[curso][turma][turno].keys()) or len(child.grade[curso][turma][turno][time]) == 0:
+                    #     turno = random.randint(0,6)
+                    #     while len(fathers[i].error_dias[turno]) == 0:
+                    #         turno = random.randint(0,6)
+                    #     time = random.choice(fathers[i].error_dias[turno])
+                    #     curso = random.randint(0,len(self.config.cursos)-1)
+                    #     turma = random.randint(0,len(self.config.cursos[curso].turmas)-1)
+                    #     while len(child.grade[curso][turma][turno]) == 0 or time not in list(child.grade[curso][turma][turno].keys()):
+                    #         turno = random.randint(0,6)
+                    #         while len(fathers[i].error_dias[turno]) == 0:
+                    #             turno = random.randint(0,6)
+                    #         time = random.choice(fathers[i].error_dias[turno])
+                    #         curso = random.randint(0,len(self.config.cursos)-1)
+                    #         turma = random.randint(0,len(self.config.cursos[curso].turmas)-1)
+                    # materia1 = random.randint(0, len(child.grade[curso][turma][turno][time])-1)
+                    # materia2 = random.randint(0, len(child.grade[curso][turma][turno][time])-1)
+                    # while materia1 == materia2:
+                    #     materia2 = random.randint(0, len(child.grade[curso][turma][turno][time])-1)
+                    # aux = child.grade[curso][turma][turno][time][materia1]
+                    # child.grade[curso][turma][turno][time][materia1] = child.grade[curso][turma][turno][time][materia2]
+                    # child.grade[curso][turma][turno][time][materia2] = aux
+                        
+                    
+                    
+                    
+                    
+                    
+                    
+                    curso = random.randint(0,len(self.config.cursos)-1)
+                    turma = random.randint(0,len(self.config.cursos[curso].turmas)-1)
                     turno = random.randint(0,len(self.config.cursos[curso].turmas[turma].turnos)-1)
                     while len(child.grade[curso][turma][turno]) == 0:
                         turno = random.randint(0,len(self.config.cursos[curso].turmas[turma].turnos)-1)
                     time = random.choice(list(child.grade[curso][turma][turno].keys()))
-                    while len(child.grade[curso][turma][turno][time]) == 0:
+                    while len(child.grade[curso][turma][turno][time]) == 0 or time not in fathers[i].error_dias[turno]:
+                        curso = random.randint(0,len(self.config.cursos)-1)
+                        turma = random.randint(0,len(self.config.cursos[curso].turmas)-1)
                         turno = random.randint(0,len(self.config.cursos[curso].turmas[turma].turnos)-1)
                         while len(child.grade[curso][turma][turno]) == 0:
                             turno = random.randint(0,len(self.config.cursos[curso].turmas[turma].turnos)-1)
@@ -106,6 +162,71 @@ class Gen:
                     aux = child.grade[curso][turma][turno][time][materia1]
                     child.grade[curso][turma][turno][time][materia1] = child.grade[curso][turma][turno][time][materia2]
                     child.grade[curso][turma][turno][time][materia2] = aux
+                    if mutate>=65:
+                        curso = random.randint(0,len(self.config.cursos)-1)
+                        turma = random.randint(0,len(self.config.cursos[curso].turmas)-1)
+                        turno = random.randint(0,len(self.config.cursos[curso].turmas[turma].turnos)-1)
+                        while len(child.grade[curso][turma][turno]) == 0:
+                            turno = random.randint(0,len(self.config.cursos[curso].turmas[turma].turnos)-1)
+                        time = random.choice(list(child.grade[curso][turma][turno].keys()))
+                        while len(child.grade[curso][turma][turno][time]) == 0 or time not in fathers[i].error_dias[turno]:
+                            curso = random.randint(0,len(self.config.cursos)-1)
+                            turma = random.randint(0,len(self.config.cursos[curso].turmas)-1)
+                            turno = random.randint(0,len(self.config.cursos[curso].turmas[turma].turnos)-1)
+                            while len(child.grade[curso][turma][turno]) == 0:
+                                turno = random.randint(0,len(self.config.cursos[curso].turmas[turma].turnos)-1)
+                            time = random.choice(list(child.grade[curso][turma][turno].keys()))
+                        materia1 = random.randint(0, len(child.grade[curso][turma][turno][time])-1)
+                        materia2 = random.randint(0, len(child.grade[curso][turma][turno][time])-1)
+                        while materia1 == materia2:
+                            materia2 = random.randint(0, len(child.grade[curso][turma][turno][time])-1)
+                        aux = child.grade[curso][turma][turno][time][materia1]
+                        child.grade[curso][turma][turno][time][materia1] = child.grade[curso][turma][turno][time][materia2]
+                        child.grade[curso][turma][turno][time][materia2] = aux
+                    
+                    if mutate>=55:
+                        curso = random.randint(0,len(self.config.cursos)-1)
+                        turma = random.randint(0,len(self.config.cursos[curso].turmas)-1)
+                        turno = random.randint(0,len(self.config.cursos[curso].turmas[turma].turnos)-1)
+                        while len(child.grade[curso][turma][turno]) == 0:
+                            turno = random.randint(0,len(self.config.cursos[curso].turmas[turma].turnos)-1)
+                        time = random.choice(list(child.grade[curso][turma][turno].keys()))
+                        while len(child.grade[curso][turma][turno][time]) == 0 or time not in fathers[i].error_dias[turno]:
+                            curso = random.randint(0,len(self.config.cursos)-1)
+                            turma = random.randint(0,len(self.config.cursos[curso].turmas)-1)
+                            turno = random.randint(0,len(self.config.cursos[curso].turmas[turma].turnos)-1)
+                            while len(child.grade[curso][turma][turno]) == 0:
+                                turno = random.randint(0,len(self.config.cursos[curso].turmas[turma].turnos)-1)
+                            time = random.choice(list(child.grade[curso][turma][turno].keys()))
+                        materia1 = random.randint(0, len(child.grade[curso][turma][turno][time])-1)
+                        materia2 = random.randint(0, len(child.grade[curso][turma][turno][time])-1)
+                        while materia1 == materia2:
+                            materia2 = random.randint(0, len(child.grade[curso][turma][turno][time])-1)
+                        aux = child.grade[curso][turma][turno][time][materia1]
+                        child.grade[curso][turma][turno][time][materia1] = child.grade[curso][turma][turno][time][materia2]
+                        child.grade[curso][turma][turno][time][materia2] = aux
+                    
+                    if mutate>=45:
+                        curso = random.randint(0,len(self.config.cursos)-1)
+                        turma = random.randint(0,len(self.config.cursos[curso].turmas)-1)
+                        turno = random.randint(0,len(self.config.cursos[curso].turmas[turma].turnos)-1)
+                        while len(child.grade[curso][turma][turno]) == 0:
+                            turno = random.randint(0,len(self.config.cursos[curso].turmas[turma].turnos)-1)
+                        time = random.choice(list(child.grade[curso][turma][turno].keys()))
+                        while len(child.grade[curso][turma][turno][time]) == 0 or time not in fathers[i].error_dias[turno]:
+                            curso = random.randint(0,len(self.config.cursos)-1)
+                            turma = random.randint(0,len(self.config.cursos[curso].turmas)-1)
+                            turno = random.randint(0,len(self.config.cursos[curso].turmas[turma].turnos)-1)
+                            while len(child.grade[curso][turma][turno]) == 0:
+                                turno = random.randint(0,len(self.config.cursos[curso].turmas[turma].turnos)-1)
+                            time = random.choice(list(child.grade[curso][turma][turno].keys()))
+                        materia1 = random.randint(0, len(child.grade[curso][turma][turno][time])-1)
+                        materia2 = random.randint(0, len(child.grade[curso][turma][turno][time])-1)
+                        while materia1 == materia2:
+                            materia2 = random.randint(0, len(child.grade[curso][turma][turno][time])-1)
+                        aux = child.grade[curso][turma][turno][time][materia1]
+                        child.grade[curso][turma][turno][time][materia1] = child.grade[curso][turma][turno][time][materia2]
+                        child.grade[curso][turma][turno][time][materia2] = aux
                     newGen.append(child)
         self.individuos = newGen
 
