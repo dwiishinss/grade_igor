@@ -19,7 +19,7 @@ def start_grade(cursos, maxMat):
             materias = cursos[i].turmas[j].materias
             k = 0
             while(k < len(materias)):
-                if materias[k].aula > maxMat:
+                if materias[k].aula > maxMat[i]:
                     materia = Materia(materias[k].name, materias[k].professor, math.floor(materias[k].aula/2))
                     materias[k].aula = math.ceil(materias[k].aula/2)
                     materias.append(materia)
@@ -72,6 +72,7 @@ def readJson(arquive_name, save):
                 materias = []
                 for k in i["turmas"][j]["materias"]:
                     materias.append(Materia(k["name"], int(k["teacher"]), k["aulas"]))
+
                 seg = i["turmas"][j]["segunda"]
                 ter = i["turmas"][j]["terca"]
                 qua = i["turmas"][j]["quarta"]

@@ -6,7 +6,7 @@
     ],
     "IFTM": {
         "advanced": [
-            3,
+            [2,3],
             50
         ],
         "turnos": [
@@ -54,6 +54,25 @@
                     40,
                     30,
                     20
+                ]
+            },
+            {
+                "name": "Noturno",
+                "iniciohora": 19,
+                "iniciomin": 0,
+                "fimhora": 22,
+                "fimmin": 30,
+                "aulas horas": [
+                    19,
+                    19,
+                    20,
+                    21
+                ],
+                "aulas minutos": [
+                    0,
+                    50,
+                    50,
+                    40
                 ]
             }
         ],
@@ -123,9 +142,20 @@
             "IA",
             "CA",
             "GEST",
-            "COMP"
+            "COMP",
+            "FM",
+            "FWD",
+            "Ex1",
+            "MBD",
+            "LC",
+            "LSW",
+            "Ex2"
         ],
         "professores": [
+            {
+                "name": "Aline Alves Ribeiro",
+                "restriction": []
+            },
             {
                 "name": "Ademir da Guia Oliveira",
                 "restriction": []
@@ -401,13 +431,124 @@
             {
                 "name": "Wilma Maria Pereira",
                 "restriction": []
-            },
-            {
-                "name": "Aline Alves Ribeiro",
-                "restriction": []
             }
         ],
         "cursos": [
+            {
+                "name": "ADS",
+                "turmas": [
+                    {
+                        "turma": 0,
+                        "segunda": [
+                            "Noturno"
+                        ],
+                        "terca": [
+                            "Noturno"
+                        ],
+                        "quarta": [
+                            "Noturno"
+                        ],
+                        "quinta": [
+                            "Noturno"
+                        ],
+                        "sexta": [
+                            "Noturno"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": []                    
+                    },
+                    {
+                        "turma": 1,
+                        "segunda": [
+                            "Noturno"
+                        ],
+                        "terca": [
+                            "Noturno"
+                        ],
+                        "quarta": [
+                            "Noturno"
+                        ],
+                        "quinta": [
+                            "Noturno"
+                        ],
+                        "sexta": [
+                            "Noturno"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "ALGO",
+                                "teacher": "23",
+                                "aulas": 8
+                            },
+                            {
+                                "name": "FM",
+                                "teacher": "34",
+                                "aulas": 6
+                            },
+                            {
+                                "name": "FWD",
+                                "teacher": "46",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "AOC",
+                                "teacher": "57",
+                                "aulas": 3
+                            }
+                        ]                    
+                    },
+                    {
+                        "turma": 2,
+                        "segunda": [
+                            "Noturno"
+                        ],
+                        "terca": [
+                            "Noturno"
+                        ],
+                        "quarta": [
+                            "Noturno"
+                        ],
+                        "quinta": [
+                            "Noturno"
+                        ],
+                        "sexta": [
+                            "Noturno"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "ED",
+                                "teacher": "61",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "MBD",
+                                "teacher": "9",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "SO",
+                                "teacher": "28",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "LC",
+                                "teacher": "64",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "LSW",
+                                "teacher": "24",
+                                "aulas": 2
+                            }
+                        ]                    
+                    }
+                ]
+            },
             {
                 "name": "Engenharia de Computa\u00e7\u00e3o",
                 "turmas": [

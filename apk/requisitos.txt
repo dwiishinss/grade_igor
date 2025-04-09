@@ -1,0 +1,2 @@
+Acrescentar criterios de restrição para professores (horarios ocupados)
+Descobrir os requisitos legais

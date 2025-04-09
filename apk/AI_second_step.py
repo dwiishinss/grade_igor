@@ -31,7 +31,7 @@ class Gen:
             individuo = Individuo(config)
             self.individuos.append(individuo)
 
-    def calcula_fit(self):
+    def calcula_fit(self, gen):
         for ind in range(self.lenIndividuos):
             individuo = self.individuos[ind]
             fit = 0
@@ -49,11 +49,15 @@ class Gen:
             for i in range(len(self.config.cursos)):
                 for j in range(len(self.config.cursos[i].turmas)):
                     for k in range(len(self.config.cursos[i].turmas[j].turnos)):
-                        inicio = 0
                         for n in individuo.grade[i][j][k]:
+                            inicio = 0
                             for z in individuo.grade[i][j][k][n]:
                                 for cont in range(z.aula):
-                                    professores[z.professor][k][n][inicio] += 1
+                                    if z.professor != -1:
+                                        professores[z.professor][k][n][inicio] += 1
+                                    # if ind == 0 and gen == self.gens-1:
+                                    #     # if z.professor == "69":
+                                    #     print(f'{z.professor} {k} {n} {inicio}')
                                     inicio+=1
             for i in range(len(professores)):
                 for j in range(len(professores[i])):
@@ -62,7 +66,11 @@ class Gen:
                             if professores[i][j][k.name][l] > 1:
                                 if k.name not in individuo.error_dias[j]:
                                     individuo.error_dias[j].append(k.name)
+                                if ind == 0 and gen == self.gens-1:
+                                    print(f'{i} {self.config.professores[i].name} {j} {k.name} {l}')
                                 fitConflitoProfs+=professores[i][j][k.name][l]-1
+            
+
             fit-=fitConflitoProfs
             self.individuos[ind].fit = fit
 
@@ -246,13 +254,14 @@ class Gen:
     
     def train(self):
         ev = 1
-        self.calcula_fit()
+        self.calcula_fit(0)
         self.order()
         for i in range(self.gens):
             fathers = self.select_father()
             self.new_gen(fathers)
-            self.calcula_fit()
-            self.order()
+            self.calcula_fit(i)
+            if(i != self.gens-1):
+                self.order()
             if self.individuos[0].fit == 0:
                 break
             if i >= self.gens*(ev/20):
