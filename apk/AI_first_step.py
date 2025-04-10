@@ -272,7 +272,6 @@ class Gen:
             self.order()
             if self.individuos[0].fit == 0:
                 break
-            print(i)
             if i >= self.gens*(ev/20):
                 bar = ''.join(["|"]*ev)
                 line = ''.join(["-"]*(20-ev))

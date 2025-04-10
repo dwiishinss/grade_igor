@@ -1,2 +1,4 @@
 Acrescentar criterios de restrição para professores (horarios ocupados)
 Descobrir os requisitos legais
+Retirar o problema de laço infinito
+Melhorar a visualização da planilha

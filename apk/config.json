@@ -149,7 +149,24 @@
             "MBD",
             "LC",
             "LSW",
-            "Ex2"
+            "Ex2",
+            "POO",
+            "TIPW",
+            "Ex3",
+            "DAW1",
+            "RC",
+            "Ex4",
+            "DAW2",
+            "LESOF",
+            "PP",
+            "ISA",
+            "IPROB",
+            "Ex5",
+            "IC",
+            "CD",
+            "GP",
+            "SI",
+            "Ex6"
         ],
         "professores": [
             {
@@ -523,7 +540,7 @@
                             {
                                 "name": "ED",
                                 "teacher": "61",
-                                "aulas": 2
+                                "aulas": 8
                             },
                             {
                                 "name": "MBD",
@@ -533,16 +550,199 @@
                             {
                                 "name": "SO",
                                 "teacher": "28",
-                                "aulas": 2
+                                "aulas": 4
                             },
                             {
                                 "name": "LC",
                                 "teacher": "64",
-                                "aulas": 2
+                                "aulas": 3
                             },
                             {
                                 "name": "LSW",
                                 "teacher": "24",
+                                "aulas": 2
+                            }
+                        ]                    
+                    },
+                    {
+                        "turma": 3,
+                        "segunda": [
+                            "Noturno"
+                        ],
+                        "terca": [
+                            "Noturno"
+                        ],
+                        "quarta": [
+                            "Noturno"
+                        ],
+                        "quinta": [
+                            "Noturno"
+                        ],
+                        "sexta": [
+                            "Noturno"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "POO",
+                                "teacher": "20",
+                                "aulas": 6
+                            },
+                            {
+                                "name": "PO",
+                                "teacher": "61",
+                                "aulas": 5
+                            },
+                            {
+                                "name": "BD",
+                                "teacher": "59",
+                                "aulas": 6
+                            },
+                            {
+                                "name": "TIPW",
+                                "teacher": "24",
+                                "aulas": 2
+                            }
+                        ]                    
+                    },
+                    {
+                        "turma": 4,
+                        "segunda": [
+                            "Noturno"
+                        ],
+                        "terca": [
+                            "Noturno"
+                        ],
+                        "quarta": [
+                            "Noturno"
+                        ],
+                        "quinta": [
+                            "Noturno"
+                        ],
+                        "sexta": [
+                            "Noturno"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "DAW1",
+                                "teacher": "51",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "ESOF",
+                                "teacher": "48",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "PDM",
+                                "teacher": "32",
+                                "aulas": 6
+                            },
+                            {
+                                "name": "RC",
+                                "teacher": "26",
+                                "aulas": 4
+                            }
+                        ]                    
+                    },
+                    {
+                        "turma": 5,
+                        "segunda": [
+                            "Noturno"
+                        ],
+                        "terca": [
+                            "Noturno"
+                        ],
+                        "quarta": [
+                            "Noturno"
+                        ],
+                        "quinta": [
+                            "Noturno"
+                        ],
+                        "sexta": [
+                            "Noturno"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "DAW2",
+                                "teacher": "39",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "LESOF",
+                                "teacher": "48",
+                                "aulas": 6
+                            },
+                            {
+                                "name": "PP",
+                                "teacher": "46",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "ISA",
+                                "teacher": "28",
+                                "aulas": 3
+                            },
+                            {
+                                "name": "IPROB",
+                                "teacher": "34",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "ETICA",
+                                "teacher": "64",
+                                "aulas": 2
+                            }
+                        ]                    
+                    },
+                    {
+                        "turma": 6,
+                        "segunda": [
+                            "Noturno"
+                        ],
+                        "terca": [
+                            "Noturno"
+                        ],
+                        "quarta": [
+                            "Noturno"
+                        ],
+                        "quinta": [
+                            "Noturno"
+                        ],
+                        "sexta": [
+                            "Noturno"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "IC",
+                                "teacher": "32",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "CD",
+                                "teacher": "42",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "GP",
+                                "teacher": "46",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "SI",
+                                "teacher": "22",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "GEST",
+                                "teacher": "4",
                                 "aulas": 2
                             }
                         ]                    

@@ -41,21 +41,26 @@ def init_xlsm(config, grade):
         index = 1
         for j in range(7):
             start = "%s1" % getLetter(index)
-            books[i][start] = dias[j]
-            books[i][start].font = header_font
-            books[i][start].fill = header_fill
-            books[i][start].alignment = header_alignment
-            books[i][start].border = thin_border
-            for k in config.turnos:
-                for l in k.aulas:
-                    il = "%s2" % getLetter(index)
-                    books[i][il] = f'{l//60:02d}:{l%60:02d}\n{(l+config.tempAula)//60:02d}:{(l+config.tempAula)%60:02d}'
-                    books[i][il].font = header_font
-                    books[i][il].fill = header_fill
-                    books[i][il].alignment = header_alignment
-                    books[i][il].border = thin_border
-                    index+=1
-            books[i].merge_cells(f'{start}:{"%s1" % getLetter(index-1)}')
+            test = 0
+            for k in config.cursos[i].turno[j]:
+                for m in config.turnos:
+                    if m.name in k:
+                        for l in m.aulas:
+                            il = "%s2" % getLetter(index)
+                            books[i][il] = f'{l//60:02d}:{l%60:02d}\n{(l+config.tempAula)//60:02d}:{(l+config.tempAula)%60:02d}'
+                            books[i][il].font = header_font
+                            books[i][il].fill = header_fill
+                            books[i][il].alignment = header_alignment
+                            books[i][il].border = thin_border
+                            test = 1
+                            index+=1
+            if test == 1:
+                books[i][start] = dias[j]
+                books[i][start].font = header_font
+                books[i][start].fill = header_fill
+                books[i][start].alignment = header_alignment
+                books[i][start].border = thin_border
+                books[i].merge_cells(f'{start}:{"%s1" % getLetter(index-1)}')
         
         for j in range(len(grade[i])):
             books[i][f'A{j+3}'] = f'{j+1}º periodo'
@@ -65,43 +70,35 @@ def init_xlsm(config, grade):
             books[i][f'A{j+3}'].border = thin_border
             index = 1
             for k in range(len(grade[i][j])):
-                if len(grade[i][j][k]) == 0:
-                    for turn in config.turnos:
-                        for aulas in range(len(turn.aulas)):
-                            books[i][f'{getLetter(index)}{j+3}'] = f'-'
-                            books[i][f'{getLetter(index)}{j+3}'].font = body_font
-                            books[i][f'{getLetter(index)}{j+3}'].fill = body_fill
-                            books[i][f'{getLetter(index)}{j+3}'].alignment = body_alignment
-                            books[i][f'{getLetter(index)}{j+3}'].border = thin_border
-                            index+=1
                 for l in grade[i][j][k]:
                     for turn in config.turnos:
-                        if turn.name == l:
-                            for m in grade[i][j][k][l]:
-                                if m.name != "null":
-                                    for n in range(m.aula):
-                                        aux = config.professores[m.professor].name.split(' ')[0]
-                                        books[i][f'{getLetter(index)}{j+3}'] = f'{m.name}\n{aux}'
+                        if turn.name in config.cursos[i].turno[k]:
+                            if turn.name == l:
+                                for m in grade[i][j][k][l]:
+                                    if m.name != "null":
+                                        for n in range(m.aula):
+                                            aux = config.professores[m.professor].name.split(' ')[0]
+                                            books[i][f'{getLetter(index)}{j+3}'] = f'{m.name}\n{aux}'
+                                            books[i][f'{getLetter(index)}{j+3}'].font = body_font
+                                            books[i][f'{getLetter(index)}{j+3}'].fill = body_fill
+                                            books[i][f'{getLetter(index)}{j+3}'].alignment = body_alignment
+                                            books[i][f'{getLetter(index)}{j+3}'].border = thin_border
+                                            index+=1
+                                    else:
+                                        books[i][f'{getLetter(index)}{j+3}'] = f'-'
                                         books[i][f'{getLetter(index)}{j+3}'].font = body_font
                                         books[i][f'{getLetter(index)}{j+3}'].fill = body_fill
                                         books[i][f'{getLetter(index)}{j+3}'].alignment = body_alignment
                                         books[i][f'{getLetter(index)}{j+3}'].border = thin_border
                                         index+=1
-                                else:
+                            else:
+                                for aulas in range(len(turn.aulas)):
                                     books[i][f'{getLetter(index)}{j+3}'] = f'-'
                                     books[i][f'{getLetter(index)}{j+3}'].font = body_font
                                     books[i][f'{getLetter(index)}{j+3}'].fill = body_fill
                                     books[i][f'{getLetter(index)}{j+3}'].alignment = body_alignment
                                     books[i][f'{getLetter(index)}{j+3}'].border = thin_border
                                     index+=1
-                        else:
-                            for aulas in range(len(turn.aulas)):
-                                books[i][f'{getLetter(index)}{j+3}'] = f'-'
-                                books[i][f'{getLetter(index)}{j+3}'].font = body_font
-                                books[i][f'{getLetter(index)}{j+3}'].fill = body_fill
-                                books[i][f'{getLetter(index)}{j+3}'].alignment = body_alignment
-                                books[i][f'{getLetter(index)}{j+3}'].border = thin_border
-                                index+=1
                     
 
     
