@@ -1,4 +1,15 @@
+Requisitos basicos{
+    Conter todas materias em suas devidas quantidades (Feito),
+    Não permitir que o professor de aula em 2 materias distintas ao mesmo tempo (Feito),
+    Não permitir que dois blocos de aula fiquem consecutivos (Feito).
+}
 Acrescentar criterios de restrição para professores (horarios ocupados)
-Descobrir os requisitos legais
-Retirar o problema de laço infinito
-Melhorar a visualização da planilha
+Acrescentar criterios de restrição para as matérias (horarios prodibidos e horarios obrigatorios)
+Descobrir os requisitos legais{
+    Horario entre o fim da aula noturna e o inicio da aula matutina do dia seguinte,
+    Horario de almoço,
+    Tempo de deslocamento entre campos,
+    Quantidade maxima de horas diarias.
+}
+Retirar o problema de laço infinito (NÃO SEI CADEEEEEEEE)
+Melhorar a visualização da planilha (Feito)
