@@ -21,7 +21,7 @@ body_font = Font(bold=False, color="000000")
 body_fill = PatternFill(fill_type="solid", start_color="CCCCCC")
 body_alignment = Alignment(horizontal="center", vertical="center", wrap_text=True) 
 
-def init_xlsm(config, grade):
+def init_xlsx(config, grade):
     size = len(grade)
     wb = Workbook()
     books = [wb.active]
@@ -63,7 +63,7 @@ def init_xlsm(config, grade):
                 books[i].merge_cells(f'{start}:{"%s1" % getLetter(index-1)}')
         
         for j in range(len(grade[i])):
-            books[i][f'A{j+3}'] = f'{j+1}º periodo'
+            books[i][f'A{j+3}'] = f'{j+1}º período'
             books[i][f'A{j+3}'].font = header_font
             books[i][f'A{j+3}'].fill = header_fill
             books[i][f'A{j+3}'].alignment = header_alignment

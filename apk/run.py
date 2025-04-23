@@ -15,7 +15,7 @@ gen = AI2.Gen(data, 100, 1000, 0.1)
 
 best = gen.train()
 
-draw_result.init_xlsm(data, best.grade)
+draw_result.init_xlsx(data, best.grade)
 
 # for i in range(len(data.grade)):
 #     print(f'curso {i}:')

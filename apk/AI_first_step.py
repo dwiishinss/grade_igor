@@ -62,6 +62,7 @@ class Gen:
                                         cursos.append(i)
                                         turmas.append(j)
             vals_prof={}
+            vals_prof2={}
             for day in range(7):
                 for v in self.config.turnos:
                     vals_prof={}
@@ -74,6 +75,9 @@ class Gen:
                                             for z in individuo.grade[i][j][k][n]:
                                                 vals_prof.setdefault(z.professor, 0)
                                                 vals_prof[z.professor]+=z.aula 
+                                                vals_prof2.setdefault(z.professor, [])
+                                                if v.name not in vals_prof2[z.professor]:
+                                                    vals_prof2[z.professor].append(v.name) 
                     for z in vals_prof:
                         if vals_prof[z]-len(v.aulas)>0:
                             fitMultiProfs+=vals_prof[z]-len(v.aulas)
