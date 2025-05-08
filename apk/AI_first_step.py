@@ -43,6 +43,8 @@ class Gen:
             fitNumAulas=0
             fitReplicaAulas=0
             fitMultiProfs=0
+            fitPeriods=0
+            fitAlmoco=0
             for i in range(len(self.config.cursos)):
                 for j in range(len(self.config.cursos[i].turmas)):
                     for k in range(len(self.config.cursos[i].turmas[j].turnos)):
@@ -62,8 +64,15 @@ class Gen:
                                         cursos.append(i)
                                         turmas.append(j)
             vals_prof={}
-            vals_prof2={}
+            vals_period={}
+            vals_almo = {}
+            tot = 0
+            for v in self.config.turnos:
+                if v.name == 'Matutino' or v.name == 'Vespertino':
+                    tot+=len(v.aulas)
             for day in range(7):
+                vals_period={}
+                vals_almo={}
                 for v in self.config.turnos:
                     vals_prof={}
                     for i in range(len(self.config.cursos)):
@@ -73,19 +82,29 @@ class Gen:
                                     for n in individuo.grade[i][j][k]:
                                         if n == v.name:
                                             for z in individuo.grade[i][j][k][n]:
+                                                if v.name == 'Matutino' or v.name == 'Vespertino':
+                                                    vals_almo.setdefault(z.professor, 0)
+                                                    vals_almo[z.professor]+=z.aula
                                                 vals_prof.setdefault(z.professor, 0)
                                                 vals_prof[z.professor]+=z.aula 
-                                                vals_prof2.setdefault(z.professor, [])
-                                                if v.name not in vals_prof2[z.professor]:
-                                                    vals_prof2[z.professor].append(v.name) 
+                                                vals_period.setdefault(z.professor, [])
+                                                if v.name not in vals_period[z.professor]:
+                                                    vals_period[z.professor].append(v.name) 
                     for z in vals_prof:
                         if vals_prof[z]-len(v.aulas)>0:
                             fitMultiProfs+=vals_prof[z]-len(v.aulas)
+                        if z in vals_almo and vals_almo[z] > tot-1:
+                            fitAlmoco+=1
+                for z in vals_period:
+                    if len(vals_period[z]) > 2:
+                        fitPeriods+=1
             individuo.errors_turma = turmas
             individuo.errors_curso = cursos
             fit-=fitNumAulas
             fit-=fitReplicaAulas*2
             fit-=fitMultiProfs*2
+            fit-=fitPeriods
+            fit-=fitAlmoco*2
             self.individuos[ind].fit = fit
     
     
