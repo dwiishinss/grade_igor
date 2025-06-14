@@ -1,7 +1,20 @@
+
+import subprocess
+import sys
+import os
+
+def instalar_dependencias():
+    if os.path.exists('requirements.txt'):
+        subprocess.check_call([sys.executable, '-m', 'pip', 'install', '-r', 'requirements.txt'])
+
+instalar_dependencias()
+
 import config
 import AI_first_step as AI1
 import AI_second_step as AI2
 import draw_result
+
+print("Dependências instaladas. Rodando o programa...")
 
 data = config.readJson("config.json", "IFTM")
 
