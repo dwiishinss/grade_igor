@@ -27,7 +27,7 @@ def start_grade(cursos, maxMat):
                     k+=1
             for k in range(len(materias)):
                 turno = 0
-                while(len(grade[i][j][turno]) == 0 and turno<len(grade[i][j])):
+                while(len(grade[i][j][turno]) == 0 and turno < len(grade[i][j])):
                     turno+=1
                 if turno == len(grade[i][j]):
                     print("error")
@@ -43,11 +43,11 @@ def readJson(arquive_name, save):
         turnos = []
         for i in data[save]["turnos"]:
             name = i["name"]
-            inicio = i["iniciohora"]*60 + i["iniciomin"]
-            fim = i["fimhora"]*60 + i["fimmin"]
+            inicio = i["iniciohora"] * 60 + i["iniciomin"]
+            fim = i["fimhora"] * 60 + i["fimmin"]
             aulas = []
             for j in range(len(i["aulas horas"])):
-                aulas.append(i["aulas horas"][j]*60 + i["aulas minutos"][j])
+                aulas.append(i["aulas horas"][j] * 60 + i["aulas minutos"][j])
             turnos.append(
                 Turnos(name, inicio, fim, aulas)
             )
