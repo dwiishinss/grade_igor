@@ -22,11 +22,19 @@ gen = AI1.Gen(data, 100, 1000, 0.1)
 
 best = gen.train()
 
+while best.fit != 0:
+    print("Erro ao gerar a etapa 1")
+    best = gen.train()
+
 data.finish_grade(best.grade)
 
 gen = AI2.Gen(data, 100, 1000, 0.1)
 
 best = gen.train()
+
+while best.fit != 0:
+    print("Erro ao gerar a etapa 2")
+    best = gen.train()
 
 draw_result.init_xlsx(data, best.grade)
 
