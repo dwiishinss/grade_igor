@@ -31,7 +31,7 @@ class Gen:
             individuo = Individuo(config)
             self.individuos.append(individuo)
 
-    def calcula_fit(self, gen):
+    def calcula_fit(self):
         for ind in range(self.lenIndividuos):
             individuo = self.individuos[ind]
             fit = 0

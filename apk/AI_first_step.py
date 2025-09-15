@@ -45,6 +45,7 @@ class Gen:
             fitMultiProfs=0
             fitPeriods=0
             fitAlmoco=0
+            fitNoite=0
             for i in range(len(self.config.cursos)):
                 for j in range(len(self.config.cursos[i].turmas)):
                     for k in range(len(self.config.cursos[i].turmas[j].turnos)):
@@ -66,10 +67,14 @@ class Gen:
             vals_prof={}
             vals_period={}
             vals_almo = {}
-            tot = 0
+            tot_almo = 0
+            vals_noite = [{}, {}, {}, {}, {}, {}, {}]
+            tot_noite = 0
             for v in self.config.turnos:
                 if v.name == 'Matutino' or v.name == 'Vespertino':
-                    tot+=len(v.aulas)
+                    tot_almo+=len(v.aulas)
+                if v.name == 'Matutino' or v.name == 'Noturno':
+                    tot_noite+=len(v.aulas)
             for day in range(7):
                 vals_period={}
                 vals_almo={}
@@ -85,6 +90,12 @@ class Gen:
                                                 if v.name == 'Matutino' or v.name == 'Vespertino':
                                                     vals_almo.setdefault(z.professor, 0)
                                                     vals_almo[z.professor]+=z.aula
+                                                if v.name == 'Matutino':
+                                                    vals_noite[day].setdefault(z.professor, 0)
+                                                    vals_noite[day][z.professor]+=z.aula
+                                                if v.name == 'Noturno':
+                                                    vals_noite[(day+1)%7].setdefault(z.professor, 0)
+                                                    vals_noite[(day+1)%7][z.professor]+=z.aula
                                                 vals_prof.setdefault(z.professor, 0)
                                                 vals_prof[z.professor]+=z.aula 
                                                 vals_period.setdefault(z.professor, [])
@@ -93,11 +104,15 @@ class Gen:
                     for z in vals_prof:
                         if vals_prof[z]-len(v.aulas)>0:
                             fitMultiProfs+=vals_prof[z]-len(v.aulas) #garante que o professor não aparecera mais vezes do que pode durante a semana
-                        if z in vals_almo and vals_almo[z] > tot-1:
+                        if z in vals_almo and vals_almo[z] > tot_almo-1:
                             fitAlmoco+=1 #garante que o numero de aulas total do professor seja suficiente para o  pediodo de almoço
                 for z in vals_period:
                     if len(vals_period[z]) > 2:
                         fitPeriods+=1 #garante que o professor não ficará mais do que o número permitido de periodos na instituição
+            for day in range(7):
+                for z in vals_prof:
+                    if z in vals_noite[day] and vals_noite[day][z] > tot_noite-3:
+                        fitNoite+=1
             individuo.errors_turma = turmas
             individuo.errors_curso = cursos
             fit-=fitNumAulas
@@ -105,6 +120,7 @@ class Gen:
             fit-=fitMultiProfs*2
             fit-=fitPeriods
             fit-=fitAlmoco*2
+            fit-=fitNoite*2
             self.individuos[ind].fit = fit
     
     
