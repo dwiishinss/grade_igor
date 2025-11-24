@@ -6,7 +6,7 @@
     ],
     "IFTM": {
         "advanced": [
-            [2,3],
+            [2,3,3],
             50
         ],
         "turnos": [
@@ -1298,6 +1298,89 @@
                                 "name": "COMP",
                                 "teacher": "51",
                                 "aulas": 4
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Ensino Medio",
+                "turmas": [
+                    {
+                        "turma": 0,
+                        "segunda": [
+                            "Matutino", "Vespertino"
+                        ],
+                        "terca": [
+                            "Matutino", "Vespertino"
+                        ],
+                        "quarta": [
+                            "Matutino"
+                        ],
+                        "quinta": [
+                            "Matutino", "Vespertino"
+                        ],
+                        "sexta": [
+                            "Matutino", "Vespertino"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": []
+                    },
+                    {
+                        "turma": 1,
+                        "segunda": [
+                            "Vespertino"
+                        ],
+                        "terca": [
+                            "Vespertino"
+                        ],
+                        "quarta": [
+                            "Matutino"
+                        ],
+                        "quinta": [
+                            "Vespertino"
+                        ],
+                        "sexta": [
+                            "Vespertino"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "ALGO",
+                                "teacher": "23",
+                                "aulas": 7
+                            },
+                            {
+                                "name": "PI1",
+                                "teacher": "8",
+                                "aulas": 1
+                            },
+                            {
+                                "name": "GA",
+                                "teacher": "34",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "EE",
+                                "teacher": "0",
+                                "aulas": 3
+                            },
+                            {
+                                "name": "CAL1",
+                                "teacher": "38",
+                                "aulas": 5
+                            },
+                            {
+                                "name": "IE",
+                                "teacher": "41",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "ILM",
+                                "teacher": "58",
+                                "aulas": 2
                             }
                         ]
                     }

@@ -65,6 +65,8 @@ class Gen:
                                 if k.name not in individuo.error_dias[j]:
                                     individuo.error_dias[j].append(k.name)
                                 fitConflitoProfs+=professores[i][j][k.name][l]-1
+            initial_day = []
+            normal_day = []
             for day in range(7):
                 prof = ""
                 for v in self.config.turnos:
@@ -76,6 +78,12 @@ class Gen:
                                         if n == v.name:
                                             for z in range(len(individuo.grade[i][j][k][n])):
                                                 if v.name == 'Matutino':
+                                                    if day == 0:
+                                                        initial_day.append(individuo.grade[i][j][k][n][z].name)
+                                                    else:
+                                                        ini = 0
+                                                        for a in normal_day:
+                                                            for b in range(ini-)
                                                     if z == len(individuo.grade[i][j][k][n])-1:
                                                         if individuo.grade[i][j][k][n][z].name == 'null':
                                                             prof = ""
@@ -86,6 +94,9 @@ class Gen:
                                                         if prof != "":
                                                             if prof == individuo.grade[i][j][k][n][z].professor:
                                                                 fitAlmoco+=1
+                                                if v.name == 'noturno':
+                                                    normal_day.append(individuo.grade[i][j][k][n][z].name)
+
 
             fit-=fitConflitoProfs*2
             fit-=fitAlmoco
@@ -262,12 +273,12 @@ class Gen:
     
     def train(self):
         ev = 1
-        self.calcula_fit(0)
+        self.calcula_fit()
         self.order()
         for i in range(self.gens):
             fathers = self.select_father()
             self.new_gen(fathers)
-            self.calcula_fit(i)
+            self.calcula_fit()
             if(i != self.gens-1):
                 self.order()
             if self.individuos[0].fit == 0:
