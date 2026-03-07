@@ -37,6 +37,7 @@ class Gen:
             fit = 0
             fitConflitoProfs=0
             fitAlmoco=0
+            fitNoite=0
             
             professores = []
             for i in range(len(self.config.professores)):
@@ -70,6 +71,8 @@ class Gen:
             for day in range(7):
                 prof = ""
                 for v in self.config.turnos:
+                    if v.name == 'Noturno':
+                        normal_day = []
                     for i in range(len(self.config.cursos)):
                         for j in range(len(self.config.cursos[i].turmas)):
                             for k in range(len(self.config.cursos[i].turmas[j].turnos)):
@@ -79,11 +82,12 @@ class Gen:
                                             for z in range(len(individuo.grade[i][j][k][n])):
                                                 if v.name == 'Matutino':
                                                     if day == 0:
-                                                        initial_day.append(individuo.grade[i][j][k][n][z].name)
+                                                        initial_day.append(individuo.grade[i][j][k][n][z].professor)
                                                     else:
-                                                        ini = 0
-                                                        for a in normal_day:
-                                                            for b in range(ini-)
+                                                        if z < 3:
+                                                            for professor in range(len(normal_day)-3+z,len(normal_day)):
+                                                                if normal_day[professor] == individuo.grade[i][j][k][n][z].professor:
+                                                                    fitNoite+=1 #VALIDAR QUANTIDADE DE HORAS POR AULA
                                                     if z == len(individuo.grade[i][j][k][n])-1:
                                                         if individuo.grade[i][j][k][n][z].name == 'null':
                                                             prof = ""
@@ -94,12 +98,22 @@ class Gen:
                                                         if prof != "":
                                                             if prof == individuo.grade[i][j][k][n][z].professor:
                                                                 fitAlmoco+=1
-                                                if v.name == 'noturno':
-                                                    normal_day.append(individuo.grade[i][j][k][n][z].name)
+                                                if v.name == 'Noturno':
+                                                    if day == 6:
+                                                        if z > len(individuo.grade[i][j][k][n])-3:
+                                                            for professor in range(3-(len(individuo.grade[i][j][k][n])-1-z)):
+                                                                if initial_day[professor] == individuo.grade[i][j][k][n][z].professor:
+                                                                    fitNoite+=1
+                                                    else:
+                                                        if z > len(individuo.grade[i][j][k][n])-4:
+                                                            normal_day.append(individuo.grade[i][j][k][n][z].professor)
+
+
 
 
             fit-=fitConflitoProfs*2
             fit-=fitAlmoco
+            fit-=fitNoite
             self.individuos[ind].fit = fit
 
     def order(self):
