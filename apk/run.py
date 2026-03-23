@@ -18,23 +18,29 @@ print("Dependências instaladas. Rodando o programa...")
 
 data = config.readJson("config.json", "IFTM")
 
-gen = AI1.Gen(data, 100, 1000, 0.1)
+gen1 = AI1.Gen(data, 100, 1000, 0.1)
 
-best = gen.train()
+step = 0
 
-while best.fit != 0:
-    print("Erro ao gerar a etapa 1")
-    best = gen.train()
+best = gen1.train()
 
-data.finish_grade(best.grade)
+while best.fit != 0 or step == 0:
+    step = 1
+    counter = 0 
+    while best.fit != 0:
+        print("Erro ao gerar a etapa 1")
+        best = gen1.train()
 
-gen = AI2.Gen(data, 100, 1000, 0.1)
+    data.finish_grade(best.grade)
 
-best = gen.train()
+    gen2 = AI2.Gen(data, 100, 1000, 0.1)    
+    
+    best = gen2.train()
 
-while best.fit != 0:
-    print("Erro ao gerar a etapa 2")
-    best = gen.train()
+    while best.fit != 0 and counter < 10:
+        counter+=1
+        print("Erro ao gerar a etapa 2")
+        best = gen2.train()
 
 draw_result.init_xlsx(data, best.grade)
 

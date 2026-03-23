@@ -67,27 +67,40 @@ class Gen:
                                     individuo.error_dias[j].append(k.name)
                                 fitConflitoProfs+=professores[i][j][k.name][l]-1
             initial_day = []
+            initial_day.append([])
+            initial_day.append([])
+            initial_day.append([])
             normal_day = []
+            tot_night = 0
             for day in range(7):
                 prof = ""
                 for v in self.config.turnos:
                     if v.name == 'Noturno':
                         normal_day = []
+                        normal_day.append([])
+                        normal_day.append([])
+                        normal_day.append([])
+                        tot_night = 0
                     for i in range(len(self.config.cursos)):
                         for j in range(len(self.config.cursos[i].turmas)):
                             for k in range(len(self.config.cursos[i].turmas[j].turnos)):
                                 if day == k:
                                     for n in individuo.grade[i][j][k]:
+                                        tot_night = 0
                                         if n == v.name:
                                             for z in range(len(individuo.grade[i][j][k][n])):
                                                 if v.name == 'Matutino':
                                                     if day == 0:
-                                                        initial_day.append(individuo.grade[i][j][k][n][z].professor)
+                                                        tot_night+=individuo.grade[i][j][k][n][z].aula
+                                                        for dias in range(tot_night-individuo.grade[i][j][k][n][z].aula, min(tot_night, 3)):
+                                                            initial_day[dias].append(individuo.grade[i][j][k][n][z].professor)
                                                     else:
-                                                        if z < 3:
-                                                            for professor in range(len(normal_day)-3+z,len(normal_day)):
-                                                                if normal_day[professor] == individuo.grade[i][j][k][n][z].professor:
-                                                                    fitNoite+=1 #VALIDAR QUANTIDADE DE HORAS POR AULA
+                                                        tot_night+=individuo.grade[i][j][k][n][z].aula
+                                                        if "-1" != individuo.grade[i][j][k][n][z].professor:
+                                                            for dias in range(tot_night-individuo.grade[i][j][k][n][z].aula, min(tot_night, 3)):
+                                                                for day_count in range(dias, 3):
+                                                                    if normal_day[day_count].count(individuo.grade[i][j][k][n][z].professor) > 0:
+                                                                        fitNoite += normal_day[day_count].count(individuo.grade[i][j][k][n][z].professor)
                                                     if z == len(individuo.grade[i][j][k][n])-1:
                                                         if individuo.grade[i][j][k][n][z].name == 'null':
                                                             prof = ""
@@ -100,13 +113,17 @@ class Gen:
                                                                 fitAlmoco+=1
                                                 if v.name == 'Noturno':
                                                     if day == 6:
-                                                        if z > len(individuo.grade[i][j][k][n])-3:
-                                                            for professor in range(3-(len(individuo.grade[i][j][k][n])-1-z)):
-                                                                if initial_day[professor] == individuo.grade[i][j][k][n][z].professor:
-                                                                    fitNoite+=1
+                                                        tot_night+=individuo.grade[i][j][k][n][z].aula
+                                                        if "-1" != individuo.grade[i][j][k][n][z].professor:
+                                                            for dias in range(min(individuo.grade[i][j][k][n][z].aula, tot_night-1)):
+                                                                for day_count in range(dias, 3):
+                                                                    if initial_day[day_count].count(individuo.grade[i][j][k][n][z].professor) > 0:
+                                                                        fitNoite += initial_day[day_count].count(individuo.grade[i][j][k][n][z].professor)
                                                     else:
-                                                        if z > len(individuo.grade[i][j][k][n])-4:
-                                                            normal_day.append(individuo.grade[i][j][k][n][z].professor)
+                                                        tot_night+=individuo.grade[i][j][k][n][z].aula
+                                                        if(tot_night>=2):
+                                                            for dias in range(min(individuo.grade[i][j][k][n][z].aula, tot_night-1)):
+                                                                normal_day[tot_night-2-min(individuo.grade[i][j][k][n][z].aula, tot_night-1)+1+dias].append(individuo.grade[i][j][k][n][z].professor)
 
 
 
