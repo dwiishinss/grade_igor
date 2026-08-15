@@ -1,0 +1,2348 @@
+{
+    "files": [
+        "IFTM",
+        "",
+        ""
+    ],
+    "IFTM": {
+        "advanced": [
+            [
+                2,
+                3,
+                3
+            ],
+            50
+        ],
+        "turnos": [
+            {
+                "name": "Matutino",
+                "iniciohora": 7,
+                "iniciomin": 10,
+                "fimhora": 12,
+                "fimmin": 20,
+                "aulas horas": [
+                    7,
+                    8,
+                    8,
+                    9,
+                    10,
+                    11
+                ],
+                "aulas minutos": [
+                    10,
+                    0,
+                    50,
+                    50,
+                    40,
+                    30
+                ]
+            },
+            {
+                "name": "Vespertino",
+                "iniciohora": 13,
+                "iniciomin": 0,
+                "fimhora": 18,
+                "fimmin": 10,
+                "aulas horas": [
+                    13,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17
+                ],
+                "aulas minutos": [
+                    0,
+                    50,
+                    40,
+                    40,
+                    30,
+                    20
+                ]
+            },
+            {
+                "name": "Noturno",
+                "iniciohora": 19,
+                "iniciomin": 0,
+                "fimhora": 22,
+                "fimmin": 30,
+                "aulas horas": [
+                    19,
+                    19,
+                    20,
+                    21
+                ],
+                "aulas minutos": [
+                    0,
+                    50,
+                    50,
+                    40
+                ]
+            }
+        ],
+        "materias": [
+            "ALGO",
+            "PI1",
+            "GA",
+            "EE",
+            "CAL1",
+            "IE",
+            "ILM",
+            "CAL2",
+            "ALGE",
+            "ED",
+            "FIS1",
+            "PROBA",
+            "CIR1",
+            "PI2",
+            "QT",
+            "PO",
+            "PI3",
+            "AOC",
+            "MATER",
+            "CCA",
+            "FIS2",
+            "CAL3",
+            "DES",
+            "BD",
+            "ELETRO1",
+            "POOV",
+            "ELETROMAG",
+            "FIS3",
+            "CAL4",
+            "PI4",
+            "ELETRO2",
+            "CE",
+            "SO",
+            "WEB1",
+            "SS",
+            "DIGT",
+            "CALNUM",
+            "PI5",
+            "ESOF",
+            "PC",
+            "CONTROL",
+            "WEB2",
+            "MICRO",
+            "PI6",
+            "MEC",
+            "ELETROPOT",
+            "PDM",
+            "INSTA",
+            "INSTRU",
+            "PI7",
+            "FT",
+            "REDES",
+            "MTC",
+            "PDI",
+            "SD",
+            "CG",
+            "LFA",
+            "RI",
+            "PI8",
+            "CLP",
+            "ETICA",
+            "PSC",
+            "IA",
+            "CA",
+            "GEST",
+            "COMP",
+            "FM",
+            "FWD",
+            "Ex1",
+            "MBD",
+            "LC",
+            "LSW",
+            "Ex2",
+            "POO",
+            "TIPW",
+            "Ex3",
+            "DAW1",
+            "RC",
+            "Ex4",
+            "DAW2",
+            "LESOF",
+            "PP",
+            "ISA",
+            "IPROB",
+            "Ex5",
+            "IC",
+            "CD",
+            "GP",
+            "SI",
+            "Ex6"
+        ],
+        "professores": [
+            {
+                "name": "Aline Alves Ribeiro",
+                "restriction": {
+                    "1": {
+                        "Vespertino": [
+                            4
+                        ]
+                    },
+                    "3": {
+                        "Matutino": [
+                            2
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Ademir da Guia Oliveira",
+                "restriction": {
+                    "0": {
+                        "Matutino": [
+                            1
+                        ]
+                    },
+                    "2": {
+                        "Noturno": [
+                            3
+                        ]
+                    },
+                    "4": {
+                        "Vespertino": [
+                            2
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Adriano Eurípedes Medeiros Martins",
+                "restriction": {
+                    "1": {
+                        "Noturno": [
+                            1
+                        ]
+                    },
+                    "3": {
+                        "Vespertino": [
+                            5
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Ana Cristina Borges Fiuza",
+                "restriction": {
+                    "0": {
+                        "Vespertino": [
+                            3
+                        ]
+                    },
+                    "2": {
+                        "Matutino": [
+                            0
+                        ]
+                    },
+                    "4": {
+                        "Noturno": [
+                            2
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Ana Lúcia Araújo Borges",
+                "restriction": {
+                    "1": {
+                        "Matutino": [
+                            4
+                        ]
+                    },
+                    "4": {
+                        "Vespertino": [
+                            1
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Anderson Osvaldo Ribeiro",
+                "restriction": {
+                    "0": {
+                        "Noturno": [
+                            0
+                        ]
+                    },
+                    "2": {
+                        "Vespertino": [
+                            4
+                        ]
+                    },
+                    "3": {
+                        "Matutino": [
+                            3
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Andréia Crico dos Santos",
+                "restriction": {
+                    "1": {
+                        "Vespertino": [
+                            0
+                        ]
+                    },
+                    "3": {
+                        "Noturno": [
+                            2
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Anelise dos Santos Mendonça",
+                "restriction": {
+                    "0": {
+                        "Matutino": [
+                            5
+                        ]
+                    },
+                    "2": {
+                        "Vespertino": [
+                            2
+                        ]
+                    },
+                    "4": {
+                        "Noturno": [
+                            1
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Bruno Rodrigues de Oliveira",
+                "restriction": {
+                    "1": {
+                        "Matutino": [
+                            1
+                        ]
+                    },
+                    "3": {
+                        "Vespertino": [
+                            4
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Camilo de Lelis Tosta Paula",
+                "restriction": {
+                    "0": {
+                        "Vespertino": [
+                            5
+                        ]
+                    },
+                    "2": {
+                        "Noturno": [
+                            0
+                        ]
+                    },
+                    "4": {
+                        "Matutino": [
+                            2
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Clidenor Ferreira de Araújo Filho",
+                "restriction": {
+                    "1": {
+                        "Noturno": [
+                            3
+                        ]
+                    },
+                    "3": {
+                        "Matutino": [
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Cristiane Corrêa Resende",
+                "restriction": {
+                    "0": {
+                        "Matutino": [
+                            2
+                        ]
+                    },
+                    "2": {
+                        "Vespertino": [
+                            1
+                        ]
+                    },
+                    "4": {
+                        "Noturno": [
+                            3
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Cristiane Guimarães Morais",
+                "restriction": {
+                    "1": {
+                        "Vespertino": [
+                            3
+                        ]
+                    },
+                    "4": {
+                        "Matutino": [
+                            5
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Daniel Caixeta",
+                "restriction": {
+                    "0": {
+                        "Noturno": [
+                            2
+                        ]
+                    },
+                    "3": {
+                        "Vespertino": [
+                            0
+                        ]
+                    },
+                    "4": {
+                        "Matutino": [
+                            3
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Daniela Resende Silva Orbolato",
+                "restriction": {
+                    "1": {
+                        "Matutino": [
+                            2
+                        ]
+                    },
+                    "2": {
+                        "Noturno": [
+                            1
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Danilo Bizinotto Borges",
+                "restriction": {
+                    "0": {
+                        "Vespertino": [
+                            1
+                        ]
+                    },
+                    "3": {
+                        "Matutino": [
+                            4
+                        ]
+                    },
+                    "4": {
+                        "Noturno": [
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Denise Custódio",
+                "restriction": {
+                    "1": {
+                        "Vespertino": [
+                            5
+                        ]
+                    },
+                    "2": {
+                        "Matutino": [
+                            1
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Diego Silva Batista de Sousa",
+                "restriction": {
+                    "0": {
+                        "Matutino": [
+                            0
+                        ]
+                    },
+                    "2": {
+                        "Vespertino": [
+                            3
+                        ]
+                    },
+                    "4": {
+                        "Noturno": [
+                            2
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Dirceu Fernando Ferreira",
+                "restriction": {
+                    "1": {
+                        "Noturno": [
+                            0
+                        ]
+                    },
+                    "3": {
+                        "Vespertino": [
+                            2
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Walter Andrade de Freitas",
+                "restriction": {
+                    "0": {
+                        "Vespertino": [
+                            4
+                        ]
+                    },
+                    "2": {
+                        "Matutino": [
+                            5
+                        ]
+                    },
+                    "3": {
+                        "Noturno": [
+                            1
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Eduardo Augusto Silvestre",
+                "restriction": {
+                    "1": {
+                        "Matutino": [
+                            3
+                        ]
+                    },
+                    "4": {
+                        "Vespertino": [
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Elisa Norberto",
+                "restriction": {
+                    "0": {
+                        "Noturno": [
+                            3
+                        ]
+                    },
+                    "2": {
+                        "Vespertino": [
+                            5
+                        ]
+                    },
+                    "4": {
+                        "Matutino": [
+                            1
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Elson de Paula",
+                "restriction": {
+                    "1": {
+                        "Vespertino": [
+                            2
+                        ]
+                    },
+                    "3": {
+                        "Noturno": [
+                            1
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Ernani Cláudio Borges",
+                "restriction": {
+                    "0": {
+                        "Matutino": [
+                            4
+                        ]
+                    },
+                    "2": {
+                        "Noturno": [
+                            2
+                        ]
+                    },
+                    "4": {
+                        "Vespertino": [
+                            3
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Ernani Viriato de Melo",
+                "restriction": {
+                    "1": {
+                        "Vespertino": [
+                            1
+                        ]
+                    },
+                    "3": {
+                        "Matutino": [
+                            5
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Frederico Miranda",
+                "restriction": {
+                    "0": {
+                        "Vespertino": [
+                            0
+                        ]
+                    },
+                    "2": {
+                        "Matutino": [
+                            2
+                        ]
+                    },
+                    "4": {
+                        "Noturno": [
+                            3
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Frederico Renato Gomes",
+                "restriction": {
+                    "1": {
+                        "Noturno": [
+                            2
+                        ]
+                    },
+                    "3": {
+                        "Vespertino": [
+                            5
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Gustavo Finholt",
+                "restriction": {
+                    "0": {
+                        "Matutino": [
+                            1
+                        ]
+                    },
+                    "2": {
+                        "Vespertino": [
+                            4
+                        ]
+                    },
+                    "4": {
+                        "Noturno": [
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Gustavo Marino Botta",
+                "restriction": {
+                    "1": {
+                        "Vespertino": [
+                            4
+                        ]
+                    },
+                    "3": {
+                        "Matutino": [
+                            2
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Hélio Lima",
+                "restriction": {
+                    "0": {
+                        "Noturno": [
+                            1
+                        ]
+                    },
+                    "2": {
+                        "Matutino": [
+                            3
+                        ]
+                    },
+                    "4": {
+                        "Vespertino": [
+                            2
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Henrique de Oliveira Moreira",
+                "restriction": {
+                    "1": {
+                        "Matutino": [
+                            0
+                        ]
+                    },
+                    "3": {
+                        "Vespertino": [
+                            1
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Hugo Leonardo Pereira Rufino",
+                "restriction": {
+                    "0": {
+                        "Vespertino": [
+                            2
+                        ]
+                    },
+                    "2": {
+                        "Noturno": [
+                            3
+                        ]
+                    },
+                    "4": {
+                        "Matutino": [
+                            4
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Jefferson Beethoven Martins",
+                "restriction": {
+                    "1": {
+                        "Noturno": [
+                            1
+                        ]
+                    },
+                    "3": {
+                        "Matutino": [
+                            3
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Johann Max Hofmann Magalhães",
+                "restriction": {
+                    "0": {
+                        "Matutino": [
+                            5
+                        ]
+                    },
+                    "2": {
+                        "Vespertino": [
+                            0
+                        ]
+                    },
+                    "4": {
+                        "Noturno": [
+                            2
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Jorge Alencar",
+                "restriction": {
+                    "1": {
+                        "Vespertino": [
+                            3
+                        ]
+                    },
+                    "3": {
+                        "Noturno": [
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "José Ricardo Gonçalves Manzan",
+                "restriction": {
+                    "0": {
+                        "Matutino": [
+                            2
+                        ]
+                    },
+                    "2": {
+                        "Vespertino": [
+                            5
+                        ]
+                    },
+                    "4": {
+                        "Noturno": [
+                            1
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Júlio César Ferreira",
+                "restriction": {
+                    "1": {
+                        "Matutino": [
+                            4
+                        ]
+                    },
+                    "3": {
+                        "Vespertino": [
+                            2
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Kety Rosa Barros",
+                "restriction": {
+                    "0": {
+                        "Noturno": [
+                            2
+                        ]
+                    },
+                    "2": {
+                        "Matutino": [
+                            1
+                        ]
+                    },
+                    "4": {
+                        "Vespertino": [
+                            4
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Leandro Martins da Silva",
+                "restriction": {
+                    "1": {
+                        "Vespertino": [
+                            0
+                        ]
+                    },
+                    "3": {
+                        "Matutino": [
+                            5
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Lidia Bononi",
+                "restriction": {
+                    "0": {
+                        "Matutino": [
+                            3
+                        ]
+                    },
+                    "2": {
+                        "Noturno": [
+                            0
+                        ]
+                    },
+                    "4": {
+                        "Vespertino": [
+                            1
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Livia Letícia Zanier Gomes",
+                "restriction": {
+                    "1": {
+                        "Noturno": [
+                            3
+                        ]
+                    },
+                    "3": {
+                        "Vespertino": [
+                            4
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Luiz Pessoa Vicente Neto",
+                "restriction": {
+                    "0": {
+                        "Vespertino": [
+                            3
+                        ]
+                    },
+                    "2": {
+                        "Matutino": [
+                            0
+                        ]
+                    },
+                    "4": {
+                        "Noturno": [
+                            2
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Marcelo da Silva Barreiro",
+                "restriction": {
+                    "1": {
+                        "Matutino": [
+                            1
+                        ]
+                    },
+                    "3": {
+                        "Vespertino": [
+                            5
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Marcelo Pansani Freitas",
+                "restriction": {
+                    "0": {
+                        "Noturno": [
+                            1
+                        ]
+                    },
+                    "2": {
+                        "Vespertino": [
+                            2
+                        ]
+                    },
+                    "4": {
+                        "Matutino": [
+                            5
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Marcelo Ponciano da Silva",
+                "restriction": {
+                    "1": {
+                        "Vespertino": [
+                            4
+                        ]
+                    },
+                    "3": {
+                        "Matutino": [
+                            2
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Márcia do Nascimento Portes",
+                "restriction": {
+                    "0": {
+                        "Matutino": [
+                            0
+                        ]
+                    },
+                    "2": {
+                        "Noturno": [
+                            3
+                        ]
+                    },
+                    "4": {
+                        "Vespertino": [
+                            3
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Marco Antônio Maciel Pereira",
+                "restriction": {
+                    "1": {
+                        "Noturno": [
+                            2
+                        ]
+                    },
+                    "3": {
+                        "Vespertino": [
+                            1
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Marília Dias Ferreira",
+                "restriction": {
+                    "0": {
+                        "Vespertino": [
+                            5
+                        ]
+                    },
+                    "2": {
+                        "Matutino": [
+                            4
+                        ]
+                    },
+                    "4": {
+                        "Noturno": [
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Mauro Borges França",
+                "restriction": {
+                    "1": {
+                        "Matutino": [
+                            2
+                        ]
+                    },
+                    "3": {
+                        "Noturno": [
+                            1
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Muriel",
+                "restriction": {
+                    "0": {
+                        "Noturno": [
+                            3
+                        ]
+                    },
+                    "2": {
+                        "Vespertino": [
+                            0
+                        ]
+                    },
+                    "4": {
+                        "Matutino": [
+                            3
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Paula Nakamoto",
+                "restriction": {
+                    "1": {
+                        "Vespertino": [
+                            2
+                        ]
+                    },
+                    "3": {
+                        "Matutino": [
+                            5
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Rafael Godoi Orbolato",
+                "restriction": {
+                    "0": {
+                        "Matutino": [
+                            1
+                        ]
+                    },
+                    "2": {
+                        "Noturno": [
+                            2
+                        ]
+                    },
+                    "4": {
+                        "Vespertino": [
+                            4
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Raquel Bodart",
+                "restriction": {
+                    "1": {
+                        "Noturno": [
+                            0
+                        ]
+                    },
+                    "3": {
+                        "Vespertino": [
+                            3
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Rayanne Marcia Finholdt Prado",
+                "restriction": {
+                    "0": {
+                        "Vespertino": [
+                            1
+                        ]
+                    },
+                    "2": {
+                        "Matutino": [
+                            5
+                        ]
+                    },
+                    "4": {
+                        "Noturno": [
+                            1
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Renato de Oliveira",
+                "restriction": {
+                    "1": {
+                        "Matutino": [
+                            3
+                        ]
+                    },
+                    "3": {
+                        "Vespertino": [
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Roberto Gil Rodrigues Almeida",
+                "restriction": {
+                    "0": {
+                        "Noturno": [
+                            2
+                        ]
+                    },
+                    "2": {
+                        "Vespertino": [
+                            4
+                        ]
+                    },
+                    "4": {
+                        "Matutino": [
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Robson Borges Rodrigues",
+                "restriction": {
+                    "1": {
+                        "Vespertino": [
+                            5
+                        ]
+                    },
+                    "3": {
+                        "Noturno": [
+                            3
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Rogélio dos Reis Dias",
+                "restriction": {
+                    "0": {
+                        "Matutino": [
+                            4
+                        ]
+                    },
+                    "2": {
+                        "Noturno": [
+                            1
+                        ]
+                    },
+                    "4": {
+                        "Vespertino": [
+                            2
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Rogério Melo Nepomuceno",
+                "restriction": {
+                    "1": {
+                        "Noturno": [
+                            2
+                        ]
+                    },
+                    "3": {
+                        "Matutino": [
+                            1
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Rogério Rodrigues Lacerda Costa",
+                "restriction": {
+                    "0": {
+                        "Vespertino": [
+                            0
+                        ]
+                    },
+                    "2": {
+                        "Matutino": [
+                            3
+                        ]
+                    },
+                    "4": {
+                        "Noturno": [
+                            3
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Sandro",
+                "restriction": {
+                    "1": {
+                        "Matutino": [
+                            5
+                        ]
+                    },
+                    "3": {
+                        "Vespertino": [
+                            2
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Substituto computação",
+                "restriction": {
+                    "0": {
+                        "Noturno": [
+                            0
+                        ]
+                    },
+                    "2": {
+                        "Vespertino": [
+                            5
+                        ]
+                    },
+                    "4": {
+                        "Matutino": [
+                            2
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Silas",
+                "restriction": {
+                    "1": {
+                        "Vespertino": [
+                            1
+                        ]
+                    },
+                    "3": {
+                        "Noturno": [
+                            2
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Substituto eletrônica",
+                "restriction": {
+                    "0": {
+                        "Matutino": [
+                            0
+                        ]
+                    },
+                    "2": {
+                        "Vespertino": [
+                            3
+                        ]
+                    },
+                    "4": {
+                        "Noturno": [
+                            1
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Substituto Matemática",
+                "restriction": {
+                    "1": {
+                        "Noturno": [
+                            3
+                        ]
+                    },
+                    "3": {
+                        "Matutino": [
+                            4
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Thalita Mendes Resende",
+                "restriction": {
+                    "0": {
+                        "Vespertino": [
+                            4
+                        ]
+                    },
+                    "2": {
+                        "Matutino": [
+                            1
+                        ]
+                    },
+                    "4": {
+                        "Noturno": [
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Vinícius Fonseca Maciel",
+                "restriction": {
+                    "1": {
+                        "Matutino": [
+                            2
+                        ]
+                    },
+                    "3": {
+                        "Vespertino": [
+                            5
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Viviane Moretto da Silva Fuly",
+                "restriction": {
+                    "0": {
+                        "Noturno": [
+                            2
+                        ]
+                    },
+                    "2": {
+                        "Vespertino": [
+                            1
+                        ]
+                    },
+                    "4": {
+                        "Matutino": [
+                            5
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Walter",
+                "restriction": {
+                    "1": {
+                        "Vespertino": [
+                            3
+                        ]
+                    },
+                    "3": {
+                        "Noturno": [
+                            1
+                        ]
+                    }
+                }
+            },
+            {
+                "name": "Wilma Maria Pereira",
+                "restriction": {
+                    "0": {
+                        "Matutino": [
+                            3
+                        ]
+                    },
+                    "2": {
+                        "Noturno": [
+                            0
+                        ]
+                    },
+                    "4": {
+                        "Vespertino": [
+                            4
+                        ]
+                    }
+                }
+            }
+        ],
+        "cursos": [
+            {
+                "name": "ADS",
+                "turmas": [
+                    {
+                        "turma": 0,
+                        "segunda": [
+                            "Noturno"
+                        ],
+                        "terca": [
+                            "Noturno"
+                        ],
+                        "quarta": [
+                            "Noturno"
+                        ],
+                        "quinta": [
+                            "Noturno"
+                        ],
+                        "sexta": [
+                            "Noturno"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": []
+                    },
+                    {
+                        "turma": 1,
+                        "segunda": [
+                            "Noturno"
+                        ],
+                        "terca": [
+                            "Noturno"
+                        ],
+                        "quarta": [
+                            "Noturno"
+                        ],
+                        "quinta": [
+                            "Noturno"
+                        ],
+                        "sexta": [
+                            "Noturno"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "ALGO",
+                                "teacher": "23",
+                                "aulas": 8
+                            },
+                            {
+                                "name": "FM",
+                                "teacher": "34",
+                                "aulas": 6
+                            },
+                            {
+                                "name": "FWD",
+                                "teacher": "46",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "AOC",
+                                "teacher": "57",
+                                "aulas": 3
+                            }
+                        ]
+                    },
+                    {
+                        "turma": 2,
+                        "segunda": [
+                            "Noturno"
+                        ],
+                        "terca": [
+                            "Noturno"
+                        ],
+                        "quarta": [
+                            "Noturno"
+                        ],
+                        "quinta": [
+                            "Noturno"
+                        ],
+                        "sexta": [
+                            "Noturno"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "ED",
+                                "teacher": "61",
+                                "aulas": 8
+                            },
+                            {
+                                "name": "MBD",
+                                "teacher": "9",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "SO",
+                                "teacher": "28",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "LC",
+                                "teacher": "64",
+                                "aulas": 3
+                            },
+                            {
+                                "name": "LSW",
+                                "teacher": "24",
+                                "aulas": 2
+                            }
+                        ]
+                    },
+                    {
+                        "turma": 3,
+                        "segunda": [
+                            "Noturno"
+                        ],
+                        "terca": [
+                            "Noturno"
+                        ],
+                        "quarta": [
+                            "Noturno"
+                        ],
+                        "quinta": [
+                            "Noturno"
+                        ],
+                        "sexta": [
+                            "Noturno"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "POO",
+                                "teacher": "20",
+                                "aulas": 6
+                            },
+                            {
+                                "name": "PO",
+                                "teacher": "61",
+                                "aulas": 5
+                            },
+                            {
+                                "name": "BD",
+                                "teacher": "59",
+                                "aulas": 6
+                            },
+                            {
+                                "name": "TIPW",
+                                "teacher": "24",
+                                "aulas": 2
+                            }
+                        ]
+                    },
+                    {
+                        "turma": 4,
+                        "segunda": [
+                            "Noturno"
+                        ],
+                        "terca": [
+                            "Noturno"
+                        ],
+                        "quarta": [
+                            "Noturno"
+                        ],
+                        "quinta": [
+                            "Noturno"
+                        ],
+                        "sexta": [
+                            "Noturno"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "DAW1",
+                                "teacher": "51",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "ESOF",
+                                "teacher": "48",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "PDM",
+                                "teacher": "32",
+                                "aulas": 6
+                            },
+                            {
+                                "name": "RC",
+                                "teacher": "26",
+                                "aulas": 4
+                            }
+                        ]
+                    },
+                    {
+                        "turma": 5,
+                        "segunda": [
+                            "Noturno"
+                        ],
+                        "terca": [
+                            "Noturno"
+                        ],
+                        "quarta": [
+                            "Noturno"
+                        ],
+                        "quinta": [
+                            "Noturno"
+                        ],
+                        "sexta": [
+                            "Noturno"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "DAW2",
+                                "teacher": "39",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "LESOF",
+                                "teacher": "48",
+                                "aulas": 6
+                            },
+                            {
+                                "name": "PP",
+                                "teacher": "46",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "ISA",
+                                "teacher": "28",
+                                "aulas": 3
+                            },
+                            {
+                                "name": "IPROB",
+                                "teacher": "34",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "ETICA",
+                                "teacher": "64",
+                                "aulas": 2
+                            }
+                        ]
+                    },
+                    {
+                        "turma": 6,
+                        "segunda": [
+                            "Noturno"
+                        ],
+                        "terca": [
+                            "Noturno"
+                        ],
+                        "quarta": [
+                            "Noturno"
+                        ],
+                        "quinta": [
+                            "Noturno"
+                        ],
+                        "sexta": [
+                            "Noturno"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "IC",
+                                "teacher": "32",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "CD",
+                                "teacher": "42",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "GP",
+                                "teacher": "46",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "SI",
+                                "teacher": "22",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "GEST",
+                                "teacher": "4",
+                                "aulas": 2
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Engenharia de Computa\u00e7\u00e3o",
+                "turmas": [
+                    {
+                        "turma": 0,
+                        "segunda": [
+                            "Matutino",
+                            "Vespertino"
+                        ],
+                        "terca": [
+                            "Matutino",
+                            "Vespertino"
+                        ],
+                        "quarta": [
+                            "Matutino"
+                        ],
+                        "quinta": [
+                            "Matutino",
+                            "Vespertino"
+                        ],
+                        "sexta": [
+                            "Matutino",
+                            "Vespertino"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": []
+                    },
+                    {
+                        "turma": 1,
+                        "segunda": [
+                            "Vespertino"
+                        ],
+                        "terca": [
+                            "Vespertino"
+                        ],
+                        "quarta": [
+                            "Matutino"
+                        ],
+                        "quinta": [
+                            "Vespertino"
+                        ],
+                        "sexta": [
+                            "Vespertino"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "ALGO",
+                                "teacher": "23",
+                                "aulas": 7
+                            },
+                            {
+                                "name": "PI1",
+                                "teacher": "8",
+                                "aulas": 1
+                            },
+                            {
+                                "name": "GA",
+                                "teacher": "34",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "EE",
+                                "teacher": "0",
+                                "aulas": 3
+                            },
+                            {
+                                "name": "CAL1",
+                                "teacher": "38",
+                                "aulas": 5
+                            },
+                            {
+                                "name": "IE",
+                                "teacher": "41",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "ILM",
+                                "teacher": "58",
+                                "aulas": 2
+                            }
+                        ]
+                    },
+                    {
+                        "turma": 2,
+                        "segunda": [
+                            "Matutino"
+                        ],
+                        "terca": [
+                            "Matutino"
+                        ],
+                        "quarta": [
+                            "Matutino"
+                        ],
+                        "quinta": [
+                            "Matutino"
+                        ],
+                        "sexta": [
+                            "Matutino"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "CAL2",
+                                "teacher": "38",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "ALGE",
+                                "teacher": "34",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "ED",
+                                "teacher": "14",
+                                "aulas": 5
+                            },
+                            {
+                                "name": "FIS1",
+                                "teacher": "5",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "PROBA",
+                                "teacher": "49",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "CIR1",
+                                "teacher": "6",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "PI2",
+                                "teacher": "27",
+                                "aulas": 1
+                            },
+                            {
+                                "name": "QT",
+                                "teacher": "45",
+                                "aulas": 2
+                            }
+                        ]
+                    },
+                    {
+                        "turma": 3,
+                        "segunda": [
+                            "Vespertino"
+                        ],
+                        "terca": [
+                            "Vespertino"
+                        ],
+                        "quarta": [
+                            "Matutino"
+                        ],
+                        "quinta": [
+                            "Vespertino"
+                        ],
+                        "sexta": [
+                            "Vespertino"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "PO",
+                                "teacher": "14",
+                                "aulas": 5
+                            },
+                            {
+                                "name": "PI3",
+                                "teacher": "42",
+                                "aulas": 1
+                            },
+                            {
+                                "name": "AOC",
+                                "teacher": "26",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "MATER",
+                                "teacher": "6",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "CCA",
+                                "teacher": "13",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "FIS2",
+                                "teacher": "41",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "CAL3",
+                                "teacher": "38",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "DES",
+                                "teacher": "42",
+                                "aulas": 3
+                            }
+                        ]
+                    },
+                    {
+                        "turma": 4,
+                        "segunda": [
+                            "Matutino"
+                        ],
+                        "terca": [
+                            "Matutino"
+                        ],
+                        "quarta": [
+                            "Matutino"
+                        ],
+                        "quinta": [
+                            "Matutino"
+                        ],
+                        "sexta": [
+                            "Matutino"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "BD",
+                                "teacher": "9",
+                                "aulas": 7
+                            },
+                            {
+                                "name": "ELETRO1",
+                                "teacher": "37",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "POOV",
+                                "teacher": "51",
+                                "aulas": 6
+                            },
+                            {
+                                "name": "ELETROMAG",
+                                "teacher": "6",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "FIS3",
+                                "teacher": "5",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "CAL4",
+                                "teacher": "38",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "PI4",
+                                "teacher": "27",
+                                "aulas": 1
+                            }
+                        ]
+                    },
+                    {
+                        "turma": 5,
+                        "segunda": [
+                            "Vespertino"
+                        ],
+                        "terca": [
+                            "Vespertino"
+                        ],
+                        "quarta": [
+                            "Matutino"
+                        ],
+                        "quinta": [
+                            "Vespertino"
+                        ],
+                        "sexta": [
+                            "Vespertino"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "ELETRO2",
+                                "teacher": "37",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "CE",
+                                "teacher": "13",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "SO",
+                                "teacher": "46",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "WEB1",
+                                "teacher": "28",
+                                "aulas": 3
+                            },
+                            {
+                                "name": "SS",
+                                "teacher": "10",
+                                "aulas": 5
+                            },
+                            {
+                                "name": "DIGT",
+                                "teacher": "41",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "CALNUM",
+                                "teacher": "35",
+                                "aulas": 3
+                            },
+                            {
+                                "name": "PI5",
+                                "teacher": "27",
+                                "aulas": 1
+                            }
+                        ]
+                    },
+                    {
+                        "turma": 6,
+                        "segunda": [
+                            "Matutino"
+                        ],
+                        "terca": [
+                            "Matutino"
+                        ],
+                        "quarta": [
+                            "Matutino"
+                        ],
+                        "quinta": [
+                            "Matutino"
+                        ],
+                        "sexta": [
+                            "Matutino"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "ESOF",
+                                "teacher": "48",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "PC",
+                                "teacher": "0",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "CONTROL",
+                                "teacher": "8",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "WEB2",
+                                "teacher": "51",
+                                "aulas": 5
+                            },
+                            {
+                                "name": "MICRO",
+                                "teacher": "56",
+                                "aulas": 6
+                            },
+                            {
+                                "name": "PI6",
+                                "teacher": "27",
+                                "aulas": 1
+                            },
+                            {
+                                "name": "MEC",
+                                "teacher": "5",
+                                "aulas": 2
+                            }
+                        ]
+                    },
+                    {
+                        "turma": 7,
+                        "segunda": [
+                            "Vespertino"
+                        ],
+                        "terca": [
+                            "Vespertino"
+                        ],
+                        "quarta": [
+                            "Matutino"
+                        ],
+                        "quinta": [
+                            "Vespertino"
+                        ],
+                        "sexta": [
+                            "Vespertino"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "ELETROPOT",
+                                "teacher": "13",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "PDM",
+                                "teacher": "32",
+                                "aulas": 6
+                            },
+                            {
+                                "name": "INSTA",
+                                "teacher": "6",
+                                "aulas": 3
+                            },
+                            {
+                                "name": "INSTRU",
+                                "teacher": "56",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "PI7",
+                                "teacher": "0",
+                                "aulas": 1
+                            },
+                            {
+                                "name": "FT",
+                                "teacher": "41",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "REDES",
+                                "teacher": "26",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "MTC",
+                                "teacher": "0",
+                                "aulas": 3
+                            }
+                        ]
+                    },
+                    {
+                        "turma": 8,
+                        "segunda": [
+                            "Matutino"
+                        ],
+                        "terca": [
+                            "Matutino"
+                        ],
+                        "quarta": [
+                            "Matutino"
+                        ],
+                        "quinta": [
+                            "Matutino"
+                        ],
+                        "sexta": [
+                            "Matutino"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "PDI",
+                                "teacher": "42",
+                                "aulas": 3
+                            },
+                            {
+                                "name": "SD",
+                                "teacher": "58",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "CG",
+                                "teacher": "0",
+                                "aulas": 5
+                            },
+                            {
+                                "name": "LFA",
+                                "teacher": "14",
+                                "aulas": 8
+                            },
+                            {
+                                "name": "RI",
+                                "teacher": "0",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "PI8",
+                                "teacher": "0",
+                                "aulas": 1
+                            },
+                            {
+                                "name": "CLP",
+                                "teacher": "56",
+                                "aulas": 3
+                            },
+                            {
+                                "name": "ETICA",
+                                "teacher": "4",
+                                "aulas": 3
+                            }
+                        ]
+                    },
+                    {
+                        "turma": 9,
+                        "segunda": [
+                            "Vespertino"
+                        ],
+                        "terca": [
+                            "Vespertino"
+                        ],
+                        "quarta": [
+                            "Matutino"
+                        ],
+                        "quinta": [
+                            "Vespertino"
+                        ],
+                        "sexta": [
+                            "Vespertino"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "PSC",
+                                "teacher": "56",
+                                "aulas": 6
+                            },
+                            {
+                                "name": "IA",
+                                "teacher": "32",
+                                "aulas": 5
+                            },
+                            {
+                                "name": "CA",
+                                "teacher": "16",
+                                "aulas": 3
+                            },
+                            {
+                                "name": "GEST",
+                                "teacher": "4",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "COMP",
+                                "teacher": "51",
+                                "aulas": 4
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Ensino Medio",
+                "turmas": [
+                    {
+                        "turma": 0,
+                        "segunda": [
+                            "Matutino",
+                            "Vespertino"
+                        ],
+                        "terca": [
+                            "Matutino",
+                            "Vespertino"
+                        ],
+                        "quarta": [
+                            "Matutino"
+                        ],
+                        "quinta": [
+                            "Matutino",
+                            "Vespertino"
+                        ],
+                        "sexta": [
+                            "Matutino",
+                            "Vespertino"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": []
+                    },
+                    {
+                        "turma": 1,
+                        "segunda": [
+                            "Vespertino"
+                        ],
+                        "terca": [
+                            "Vespertino"
+                        ],
+                        "quarta": [
+                            "Matutino"
+                        ],
+                        "quinta": [
+                            "Vespertino"
+                        ],
+                        "sexta": [
+                            "Vespertino"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "ALGO",
+                                "teacher": "23",
+                                "aulas": 7
+                            },
+                            {
+                                "name": "PI1",
+                                "teacher": "8",
+                                "aulas": 1
+                            },
+                            {
+                                "name": "GA",
+                                "teacher": "34",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "EE",
+                                "teacher": "0",
+                                "aulas": 3
+                            },
+                            {
+                                "name": "CAL1",
+                                "teacher": "38",
+                                "aulas": 5
+                            },
+                            {
+                                "name": "IE",
+                                "teacher": "41",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "ILM",
+                                "teacher": "58",
+                                "aulas": 2
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}
