@@ -131,6 +131,7 @@ class Gen:
                 for z in vals_prof:
                     if z in vals_noite[day] and vals_noite[day][z] > tot_noite-3:
                         fitNoite+=1
+
             individuo.errors_turma = turmas
             individuo.errors_curso = cursos
             fit-=fitNumAulas

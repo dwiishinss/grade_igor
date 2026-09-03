@@ -2270,7 +2270,8 @@
                             "Vespertino"
                         ],
                         "quarta": [
-                            "Matutino"
+                            "Matutino",
+                            "Vespertino"
                         ],
                         "quinta": [
                             "Matutino",
@@ -2287,57 +2288,291 @@
                     {
                         "turma": 1,
                         "segunda": [
+                            "Matutino",
                             "Vespertino"
                         ],
                         "terca": [
+                            "Matutino",
                             "Vespertino"
                         ],
                         "quarta": [
-                            "Matutino"
+                            "Matutino",
+                            "Vespertino"
                         ],
                         "quinta": [
+                            "Matutino",
                             "Vespertino"
                         ],
                         "sexta": [
+                            "Matutino",
                             "Vespertino"
                         ],
                         "sabado": [],
                         "domingo": [],
                         "materias": [
                             {
-                                "name": "ALGO",
-                                "teacher": "23",
-                                "aulas": 7
-                            },
-                            {
-                                "name": "PI1",
-                                "teacher": "8",
-                                "aulas": 1
-                            },
-                            {
-                                "name": "GA",
-                                "teacher": "34",
-                                "aulas": 4
-                            },
-                            {
-                                "name": "EE",
-                                "teacher": "0",
+                                "name": "PORT",
+                                "teacher": "40",
                                 "aulas": 3
                             },
                             {
-                                "name": "CAL1",
-                                "teacher": "38",
+                                "name": "EDU FIS",
+                                "teacher": "62",
+                                "aulas": 1
+                            },
+                            {
+                                "name": "ARTES",
+                                "teacher": "29",
+                                "aulas": 1
+                            },
+                            {
+                                "name": "GEO",
+                                "teacher": "16",
+                                "aulas": 1
+                            },
+                            {
+                                "name": "HIST",
+                                "teacher": "11",
+                                "aulas": 1
+                            },
+                            {
+                                "name": "BIO",
+                                "teacher": "12",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "QUI",
+                                "teacher": "45",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "FIS",
+                                "teacher": "5",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "MAT",
+                                "teacher": "67",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "ICG",
+                                "teacher": "20",
+                                "aulas": 3
+                            },
+                            {
+                                "name": "PA2D",
+                                "teacher": "22",
+                                "aulas": 3
+                            },
+                            {
+                                "name": "MODEL1",
+                                "teacher": "57",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "EI",
+                                "teacher": "57",
+                                "aulas": 2
+                            }
+                        ]
+                    },
+                    {
+                        "turma": 2,
+                        "segunda": [
+                            "Matutino",
+                            "Vespertino"
+                        ],
+                        "terca": [
+                            "Matutino",
+                            "Vespertino"
+                        ],
+                        "quarta": [
+                            "Matutino",
+                            "Vespertino"
+                        ],
+                        "quinta": [
+                            "Matutino",
+                            "Vespertino"
+                        ],
+                        "sexta": [
+                            "Matutino",
+                            "Vespertino"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "BIO",
+                                "teacher": "12",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "ARTES",
+                                "teacher": "29",
+                                "aulas": 1
+                            },
+                            {
+                                "name": "EAV",
+                                "teacher": "57",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "EDU FIS",
+                                "teacher": "62",
+                                "aulas": 1
+                            },
+                            {
+                                "name": "ESPANHOL",
+                                "teacher": "3",
+                                "aulas": 1
+                            },
+                            {
+                                "name": "FIS",
+                                "teacher": "68",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "GEO",
+                                "teacher": "16",
+                                "aulas": 1
+                            },
+                            {
+                                "name": "HIS",
+                                "teacher": "11",
+                                "aulas": 1
+                            },
+                            {
+                                "name": "INGLES",
+                                "teacher": "47",
+                                "aulas": 1
+                            },
+                            {
+                                "name": "PORT",
+                                "teacher": "30",
+                                "aulas": 3
+                            },
+                            {
+                                "name": "MAT",
+                                "teacher": "67",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "MODEL2",
+                                "teacher": "15",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "PA3D",
+                                "teacher": "15",
+                                "aulas": 4
+                            },
+                            {
+                                "name": "QUI",
+                                "teacher": "7",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "SOCIO",
+                                "teacher": "18",
+                                "aulas": 2
+                            }
+                        ]
+                    },
+                    {
+                        "turma": 3,
+                        "segunda": [
+                            "Matutino",
+                            "Vespertino"
+                        ],
+                        "terca": [
+                            "Matutino",
+                            "Vespertino"
+                        ],
+                        "quarta": [
+                            "Matutino",
+                            "Vespertino"
+                        ],
+                        "quinta": [
+                            "Matutino",
+                            "Vespertino"
+                        ],
+                        "sexta": [
+                            "Matutino",
+                            "Vespertino"
+                        ],
+                        "sabado": [],
+                        "domingo": [],
+                        "materias": [
+                            {
+                                "name": "ARTES",
+                                "teacher": "29",
+                                "aulas": 1
+                            },
+                            {
+                                "name": "BIO",
+                                "teacher": "7",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "CAD",
+                                "teacher": "42",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "DJD",
+                                "teacher": "15",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "EAV",
+                                "teacher": "57",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "ESPANHOL",
+                                "teacher": "3",
+                                "aulas": 1
+                            },
+                            {
+                                "name": "FIL",
+                                "teacher": "18",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "FIS",
+                                "teacher": "68",
+                                "aulas": 3
+                            },
+                            {
+                                "name": "GEO",
+                                "teacher": "16",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "HIS",
+                                "teacher": "11",
+                                "aulas": 2
+                            },
+                            {
+                                "name": "INGLES",
+                                "teacher": "47",
+                                "aulas": 1
+                            },
+                            {
+                                "name": "PORT",
+                                "teacher": "69",
                                 "aulas": 5
                             },
                             {
-                                "name": "IE",
-                                "teacher": "41",
-                                "aulas": 2
+                                "name": "MAT",
+                                "teacher": "64",
+                                "aulas": 4
                             },
                             {
-                                "name": "ILM",
-                                "teacher": "58",
-                                "aulas": 2
+                                "name": "QUI",
+                                "teacher": "45",
+                                "aulas": 3
                             }
                         ]
                     }
